@@ -1513,6 +1513,28 @@
     }
   </style>
 </head>
+  <script>
+  // Right-click disable karein
+  document.addEventListener('contextmenu', function (e) {
+    e.preventDefault();
+  });
+
+  // Ctrl+U, F12, aur Inspect Element shortcuts block karein
+  document.addEventListener('keydown', function (e) {
+    // F12
+    if (e.key === 'F12') {
+      e.preventDefault();
+    }
+    // Ctrl+U (View Source), Ctrl+S (Save), Ctrl+Shift+I / J / C (DevTools)
+    if (e.ctrlKey && (
+      e.key.toLowerCase() === 'u' ||
+      e.key.toLowerCase() === 's' ||
+      (e.shiftKey && ['i', 'j', 'c'].includes(e.key.toLowerCase()))
+    )) {
+      e.preventDefault();
+    }
+  });
+</script>
 <body>
 
   <!-- ===== REUSABLE PCHE INLINE SVG CREST DEFINITION ===== -->
