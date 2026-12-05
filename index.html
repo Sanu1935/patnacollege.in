@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Patna College of Higher Education (PCHE), Patna, Bihar — AICTE (New Delhi) Approved & AKU (Patna) Affiliated. Admissions Open for BCA & BBA with Bihar Student Credit Card Yojana, 12+ Add-On Courses, Student Handbook 2025-26, and 100% Placement Assistance.">
+  <meta name="description" content="Patna College of Higher Education (PCHE), Patna, Bihar — AICTE (New Delhi) Approved &amp; AKU (Patna) Affiliated. Admissions Open for BCA & BBA with Bihar Student Credit Card Yojana, 12+ Add-On Courses, Student Handbook 2025-26, and 100% Placement Assistance.">
   <title>Patna College of Higher Education (PCHE) | Learn, Experience &amp; Execute</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,7 +81,7 @@
     }
     .top-links {
       display: flex;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
     .top-links a {
@@ -192,7 +192,7 @@
       position: absolute;
       top: 100%;
       left: 0;
-      min-width: 240px;
+      min-width: 245px;
       background: var(--white);
       box-shadow: var(--shadow);
       border-top: 3px solid var(--gold);
@@ -244,15 +244,6 @@
       color: var(--white);
       box-shadow: 0 6px 16px rgba(185, 28, 28, 0.35);
     }
-    .btn-navy {
-      background: var(--navy);
-      color: var(--white);
-    }
-    .btn-navy:hover {
-      background: var(--navy-mid);
-      color: var(--white);
-      box-shadow: 0 6px 16px rgba(16, 43, 80, 0.3);
-    }
     .btn-outline {
       display: inline-flex;
       align-items: center;
@@ -281,9 +272,9 @@
       cursor: pointer;
     }
 
-    /* ===== HERO SLIDER ===== */
+    /* ===== HERO SLIDER WITH REAL CAMPUS PHOTO BACKDROPS ===== */
     .hero {
-      min-height: 600px;
+      min-height: 610px;
       position: relative;
       overflow: hidden;
       background: var(--navy);
@@ -295,21 +286,30 @@
       opacity: 0;
       visibility: hidden;
       transition: opacity 0.7s ease;
-      background-size: cover;
-      background-position: center;
       display: flex;
       align-items: center;
+      overflow: hidden;
     }
     .slide.active {
       opacity: 1;
       visibility: visible;
       z-index: 1;
     }
+    .slide-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 0;
+    }
     .slide::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(95deg, rgba(10, 29, 56, 0.94) 0%, rgba(16, 43, 80, 0.78) 54%, rgba(16, 43, 80, 0.38) 100%);
+      background: linear-gradient(95deg, rgba(10, 29, 56, 0.92) 0%, rgba(16, 43, 80, 0.74) 55%, rgba(16, 43, 80, 0.35) 100%);
+      z-index: 1;
     }
     .hero-content {
       position: relative;
@@ -317,16 +317,16 @@
       width: min(1180px, 92%);
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 44px;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
       align-items: center;
-      padding: 72px 0 88px;
+      padding: 72px 0 92px;
     }
     .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(185, 28, 28, 0.9);
+      background: rgba(185, 28, 28, 0.92);
       color: var(--white);
       font-size: 11px;
       font-weight: 800;
@@ -337,21 +337,21 @@
       margin-bottom: 18px;
     }
     .eyebrow.gold-pill {
-      background: rgba(214, 168, 75, 0.2);
-      border: 1px solid rgba(240, 203, 122, 0.7);
+      background: rgba(214, 168, 75, 0.22);
+      border: 1px solid rgba(240, 203, 122, 0.75);
       color: var(--gold-light);
     }
     .hero h1 {
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: clamp(34px, 4.6vw, 56px);
+      font-size: clamp(32px, 4.4vw, 54px);
       line-height: 1.1;
       margin: 0 0 18px;
     }
     .hero p {
-      font-size: 16.5px;
+      font-size: 16px;
       color: #e4ecf6;
       max-width: 620px;
-      margin: 0 0 26px;
+      margin: 0 0 24px;
     }
     .hero-actions {
       display: flex;
@@ -361,10 +361,19 @@
     .hero-card {
       background: rgba(255, 255, 255, 0.97);
       color: var(--ink);
-      padding: 26px;
+      padding: 24px;
       border-radius: var(--radius);
       border-top: 4px solid var(--gold);
       box-shadow: var(--shadow);
+    }
+    .hero-card-thumb {
+      width: 100%;
+      height: 145px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-bottom: 14px;
+      border: 1px solid var(--line);
+      cursor: pointer;
     }
     .hero-card .tag {
       font-size: 10.5px;
@@ -376,22 +385,22 @@
     .hero-card h2 {
       font-family: Georgia, serif;
       color: var(--navy);
-      font-size: 23px;
+      font-size: 21px;
       line-height: 1.25;
-      margin: 8px 0 10px;
+      margin: 6px 0 8px;
     }
     .hero-card p {
       color: var(--muted);
       font-size: 13px;
-      margin: 0 0 14px;
+      margin: 0 0 12px;
     }
     .hero-card ul {
       padding-left: 18px;
-      margin: 0 0 16px;
+      margin: 0 0 14px;
       color: #38485e;
-      font-size: 13px;
+      font-size: 12.5px;
     }
-    .hero-card li { margin: 6px 0; }
+    .hero-card li { margin: 5px 0; }
     .hero-card-link {
       font-size: 13px;
       font-weight: 800;
@@ -491,7 +500,7 @@
     }
 
     /* ===== COMMON SECTIONS ===== */
-    section { padding: 80px 0; }
+    section { padding: 76px 0; }
     .section-kicker {
       display: inline-block;
       color: var(--crimson);
@@ -509,7 +518,7 @@
     }
     .section-lead {
       color: var(--muted);
-      max-width: 740px;
+      max-width: 760px;
       margin: 0 0 32px;
       font-size: 15.5px;
     }
@@ -518,24 +527,35 @@
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1.05fr;
-      gap: 50px;
+      gap: 48px;
       align-items: center;
     }
     .about-photo {
-      min-height: 400px;
+      min-height: 410px;
       border-radius: var(--radius);
-      background: url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=85') center/cover no-repeat;
       position: relative;
       box-shadow: var(--shadow);
       overflow: hidden;
+      background: var(--navy-dark);
+      cursor: pointer;
+    }
+    .about-photo img.about-main-img {
+      width: 100%;
+      height: 100%;
+      min-height: 410px;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+    .about-photo:hover img.about-main-img {
+      transform: scale(1.03);
     }
     .photo-caption {
       position: absolute;
-      bottom: 20px;
-      left: 20px;
-      right: 20px;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
       background: rgba(255, 255, 255, 0.96);
-      padding: 15px 18px;
+      padding: 14px 18px;
       border-left: 4px solid var(--crimson);
       border-radius: var(--radius-sm);
       box-shadow: var(--shadow-sm);
@@ -618,7 +638,7 @@
       font-weight: 500;
     }
 
-    /* ===== CHAIRMAN'S MESSAGE SECTION ===== */
+    /* ===== CHAIRMAN & LEADERSHIP SECTIONS ===== */
     .chairman-section {
       background: #ffffff;
       border-bottom: 1px solid var(--line);
@@ -635,8 +655,39 @@
       margin: 0 0 14px;
       line-height: 1.75;
     }
+    .office-banner-strip {
+      margin-top: 14px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+    .office-banner-strip img {
+      width: 100%;
+      height: 135px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--gold);
+      cursor: pointer;
+    }
+    .office-banner-strip h5 {
+      font-family: Georgia, serif;
+      color: var(--navy);
+      font-size: 16px;
+      margin: 0 0 4px;
+    }
+    .office-banner-strip p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 8px;
+      line-height: 1.5;
+    }
     .chairman-signature {
-      margin-top: 12px;
+      margin-top: 14px;
       padding-top: 16px;
       border-top: 1px solid var(--line);
       display: flex;
@@ -669,7 +720,6 @@
       border-radius: 99px;
     }
 
-    /* ===== LEADERSHIP / PRINCIPAL-CUM-MD SECTION ===== */
     .leadership {
       background: linear-gradient(180deg, var(--cream) 0%, #ffffff 100%);
     }
@@ -779,9 +829,7 @@
     }
     .exec-contact a:hover { color: var(--gold-light); }
 
-    .exec-body {
-      padding: 32px 34px;
-    }
+    .exec-body { padding: 32px 34px; }
     .exec-quote {
       background: var(--gold-pale);
       border-left: 4px solid var(--gold);
@@ -816,7 +864,6 @@
       border-radius: 99px;
     }
 
-    /* Credential Tabs */
     .cred-tabs {
       display: flex;
       gap: 8px;
@@ -893,7 +940,6 @@
     }
     .tech-row strong { color: var(--navy); }
 
-    /* Assistant Professor Academic Associations */
     .assoc-banner {
       background: #f4f7fb;
       border: 1px solid #d9e3f0;
@@ -982,17 +1028,28 @@
       box-shadow: var(--shadow-sm);
       overflow: hidden;
       display: grid;
-      grid-template-columns: 185px 1fr;
+      grid-template-columns: 200px 1fr;
       transition: transform 0.25s, box-shadow 0.25s;
     }
     .program-card:hover {
       transform: translateY(-4px);
       box-shadow: var(--shadow);
     }
-    .program-image {
-      background-size: cover;
-      background-position: center;
-      min-height: 240px;
+    .program-image-wrap {
+      position: relative;
+      min-height: 230px;
+      background: var(--navy-dark);
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .program-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .program-card:hover .program-image-wrap img {
+      transform: scale(1.05);
     }
     .program-body { padding: 24px; }
     .program-code {
@@ -1034,7 +1091,6 @@
     }
     .text-link:hover { text-decoration: underline; }
 
-    /* Bihar Student Credit Card Banner */
     .bscc-banner {
       background: linear-gradient(120deg, var(--crimson) 0%, #8b1414 55%, var(--navy) 100%);
       color: var(--white);
@@ -1338,27 +1394,27 @@
       line-height: 1.4;
     }
 
-    /* ===== PCHE STUDENT HANDBOOK 2025-26 SECTION ===== */
+    /* ===== HANDBOOK, SYLLABUS, OUTCOMES & CALENDARS ===== */
     .handbook-section {
       background: linear-gradient(180deg, var(--cream) 0%, #ffffff 100%);
       border-bottom: 1px solid var(--line);
     }
-    .handbook-shell {
+    .handbook-shell, .acad-shell {
       background: var(--white);
       border: 1px solid var(--line);
       border-radius: 14px;
       box-shadow: var(--shadow);
       overflow: hidden;
     }
-    .handbook-banner {
+    .handbook-banner, .acad-header {
       background: linear-gradient(125deg, var(--navy-dark) 0%, var(--navy) 65%, #1d4a82 100%);
       color: var(--white);
-      padding: 28px 34px;
+      padding: 26px 32px;
       border-bottom: 4px solid var(--gold);
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 20px;
       flex-wrap: wrap;
     }
     .handbook-banner-left {
@@ -1367,34 +1423,29 @@
       gap: 18px;
     }
     .handbook-crest {
-      width: 72px;
-      height: 72px;
+      width: 68px;
+      height: 68px;
       flex-shrink: 0;
       background: var(--white);
       border-radius: 50%;
       padding: 4px;
       border: 2px solid var(--gold);
     }
-    .handbook-banner h3 {
+    .handbook-banner h3, .acad-header h3 {
       font-family: Georgia, serif;
-      font-size: clamp(22px, 2.5vw, 28px);
+      font-size: clamp(20px, 2.5vw, 28px);
       margin: 0 0 4px;
       color: var(--white);
     }
-    .handbook-banner p {
+    .handbook-banner p, .acad-header p {
       margin: 0;
       font-size: 13px;
       color: #dbe6f4;
     }
-    .handbook-actions {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
     .handbook-layout {
       display: grid;
       grid-template-columns: 280px 1fr;
-      min-height: 540px;
+      min-height: 520px;
     }
     .handbook-sidebar {
       background: #f8f6f0;
@@ -1428,14 +1479,8 @@
       margin-bottom: 4px;
       transition: all 0.2s;
     }
-    .hb-nav-btn:hover {
-      background: var(--gold-pale);
-      color: var(--navy);
-    }
-    .hb-nav-btn.active {
-      background: var(--navy);
-      color: var(--gold-light);
-    }
+    .hb-nav-btn:hover { background: var(--gold-pale); color: var(--navy); }
+    .hb-nav-btn.active { background: var(--navy); color: var(--gold-light); }
     .hb-nav-num {
       font-size: 11px;
       font-weight: 800;
@@ -1445,19 +1490,13 @@
       border-radius: 4px;
       flex-shrink: 0;
     }
-    .hb-nav-btn.active .hb-nav-num {
-      background: var(--gold);
-      color: var(--navy-dark);
-    }
+    .hb-nav-btn.active .hb-nav-num { background: var(--gold); color: var(--navy-dark); }
     .handbook-content {
       padding: 32px 36px;
-      max-height: 680px;
+      max-height: 660px;
       overflow-y: auto;
     }
-    .hb-chapter {
-      display: none;
-      animation: fadeIn 0.25s ease;
-    }
+    .hb-chapter { display: none; animation: fadeIn 0.25s ease; }
     .hb-chapter.active { display: block; }
     .hb-chapter-tag {
       display: inline-block;
@@ -1521,17 +1560,8 @@
     .hb-mini-card.yellow { border-top-color: #d97706; background: #fffbeb; }
     .hb-mini-card.red { border-top-color: var(--crimson); background: #fef2f2; }
     .hb-mini-card.green { border-top-color: #16a34a; background: #f0fdf4; }
-    .hb-mini-card strong {
-      display: block;
-      font-size: 14px;
-      color: var(--navy);
-      margin-bottom: 5px;
-    }
-    .hb-mini-card p {
-      font-size: 12.5px;
-      margin: 0;
-      line-height: 1.5;
-    }
+    .hb-mini-card strong { display: block; font-size: 14px; color: var(--navy); margin-bottom: 5px; }
+    .hb-mini-card p { font-size: 12.5px; margin: 0; line-height: 1.5; }
     .hb-table {
       width: 100%;
       border-collapse: collapse;
@@ -1552,40 +1582,10 @@
     }
     .hb-table tr:nth-child(even) td { background: #faf8f3; }
 
-    /* ===== SEPARATE SECTION 1: 6-SEMESTER AKU SYLLABUS ===== */
     .syllabus-section {
       background: linear-gradient(180deg, #ffffff 0%, var(--cream) 100%);
       border-top: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
-    }
-    .acad-shell {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-    .acad-header {
-      background: linear-gradient(125deg, var(--navy-dark) 0%, var(--navy) 65%, #1d4a82 100%);
-      color: var(--white);
-      padding: 26px 32px;
-      border-bottom: 4px solid var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-    .acad-header h3 {
-      font-family: Georgia, serif;
-      font-size: clamp(20px, 2.4vw, 26px);
-      margin: 0 0 4px;
-      color: var(--white);
-    }
-    .acad-header p {
-      margin: 0;
-      font-size: 13px;
-      color: #dbe6f4;
     }
     .prog-switcher {
       display: grid;
@@ -1605,15 +1605,8 @@
       border-bottom: 4px solid transparent;
       transition: all 0.2s ease;
     }
-    .prog-switch-btn:hover {
-      background: var(--gold-pale);
-      color: var(--navy);
-    }
-    .prog-switch-btn.active {
-      background: var(--white);
-      color: var(--navy);
-      border-bottom-color: var(--crimson);
-    }
+    .prog-switch-btn:hover { background: var(--gold-pale); color: var(--navy); }
+    .prog-switch-btn.active { background: var(--white); color: var(--navy); border-bottom-color: var(--crimson); }
     .acad-subtabs {
       display: flex;
       gap: 8px;
@@ -1641,9 +1634,7 @@
       border-color: var(--line);
       border-bottom-color: var(--gold);
     }
-    .acad-body {
-      padding: 28px 32px;
-    }
+    .acad-body { padding: 28px 32px; }
     .acad-pane-title {
       font-family: Georgia, serif;
       color: var(--navy);
@@ -1720,7 +1711,6 @@
     }
     .subject-card li { margin: 5px 0; }
 
-    /* ===== SEPARATE SECTION 2: OFFICIAL POs / PSOs / COs POSTER & TABLE FORMAT ===== */
     .outcomes-section {
       background: linear-gradient(180deg, var(--cream) 0%, #ffffff 100%);
       border-bottom: 1px solid var(--line);
@@ -1745,11 +1735,7 @@
       margin-bottom: 22px;
       flex-wrap: wrap;
     }
-    .doc-letterhead-logo {
-      width: 74px;
-      height: 74px;
-      flex-shrink: 0;
-    }
+    .doc-letterhead-logo { width: 74px; height: 74px; flex-shrink: 0; }
     .doc-letterhead-text h4 {
       font-family: Georgia, 'Times New Roman', serif;
       font-size: clamp(20px, 2.5vw, 28px);
@@ -1757,17 +1743,8 @@
       margin: 0 0 4px;
       line-height: 1.15;
     }
-    .doc-letterhead-accred {
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--crimson);
-      margin-bottom: 2px;
-    }
-    .doc-letterhead-sub {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: #374151;
-    }
+    .doc-letterhead-accred { font-size: 13px; font-weight: 800; color: var(--crimson); margin-bottom: 2px; }
+    .doc-letterhead-sub { font-size: 12.5px; font-weight: 600; color: #374151; }
     .doc-big-title {
       text-align: center;
       font-family: 'Inter', sans-serif;
@@ -1806,7 +1783,6 @@
       margin: 0 0 14px;
       text-align: left;
     }
-    /* Official POs Numbered List (Attached BBA/BCA PDF Format) */
     .po-numbered-list {
       margin: 0;
       padding-left: 24px;
@@ -1815,11 +1791,7 @@
       line-height: 1.75;
       color: #1f2937;
     }
-    .po-numbered-list li {
-      margin-bottom: 10px;
-      padding-left: 6px;
-    }
-    /* Official BBA PSOs Poster Layout (Left Icons + Right Numbered List) */
+    .po-numbered-list li { margin-bottom: 10px; padding-left: 6px; }
     .pso-bba-layout {
       display: grid;
       grid-template-columns: 120px 1fr;
@@ -1853,11 +1825,7 @@
       line-height: 1.72;
       color: #1f2937;
     }
-    .pso-bba-list li {
-      margin-bottom: 10px;
-      padding-left: 6px;
-    }
-    /* Official BCA PSOs Poster Layout (Horizontal Icon + PSO1..PSO5 Rows) */
+    .pso-bba-list li { margin-bottom: 10px; padding-left: 6px; }
     .pso-bca-rows {
       display: flex;
       flex-direction: column;
@@ -1891,24 +1859,9 @@
     }
     .pso-bca-circle span.ico { font-size: 24px; line-height: 1.1; }
     .pso-bca-circle span.lbl { font-size: 9px; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; margin-top: 3px; color: var(--gold-light); }
-    .pso-bca-code {
-      font-family: Georgia, serif;
-      font-size: 19px;
-      font-weight: 700;
-      color: #1f2937;
-    }
-    .pso-bca-text {
-      font-family: Georgia, 'Times New Roman', serif;
-      font-size: 15.5px;
-      line-height: 1.65;
-      color: #1f2937;
-      margin: 0;
-    }
-    /* Official 4-Column Course Outcomes Table (Attached BBA/BCA CO PDF Format) */
-    .co-table-wrap {
-      overflow-x: auto;
-      margin-top: 12px;
-    }
+    .pso-bca-code { font-family: Georgia, serif; font-size: 19px; font-weight: 700; color: #1f2937; }
+    .pso-bca-text { font-family: Georgia, 'Times New Roman', serif; font-size: 15.5px; line-height: 1.65; color: #1f2937; margin: 0; }
+    .co-table-wrap { overflow-x: auto; margin-top: 12px; }
     .co-official-table {
       width: 100%;
       border-collapse: collapse;
@@ -1934,24 +1887,11 @@
       color: #1f2937;
       line-height: 1.6;
     }
-    .co-official-table tbody tr:nth-child(even) td {
-      background: #faf9f5;
-    }
-    .co-lead {
-      font-weight: 700;
-      color: var(--navy);
-      margin: 0 0 8px;
-      font-size: 13.5px;
-    }
-    .co-bullets {
-      margin: 0;
-      padding-left: 18px;
-    }
-    .co-bullets li {
-      margin: 5px 0;
-    }
+    .co-official-table tbody tr:nth-child(even) td { background: #faf9f5; }
+    .co-lead { font-weight: 700; color: var(--navy); margin: 0 0 8px; font-size: 13.5px; }
+    .co-bullets { margin: 0; padding-left: 18px; }
+    .co-bullets li { margin: 5px 0; }
 
-    /* ===== SEPARATE ACADEMIC CALENDAR & EXAM CALENDAR SECTIONS ===== */
     .calendar-section {
       background: linear-gradient(180deg, #ffffff 0%, var(--cream) 100%);
       border-top: 1px solid var(--line);
@@ -1981,11 +1921,7 @@
       color: var(--navy);
       margin-bottom: 3px;
     }
-    .cal-highlight-card span {
-      font-size: 12px;
-      color: var(--muted);
-      font-weight: 600;
-    }
+    .cal-highlight-card span { font-size: 12px; color: var(--muted); font-weight: 600; }
     .cal-badge {
       display: inline-block;
       font-size: 11px;
@@ -2013,18 +1949,8 @@
       border-radius: var(--radius-sm);
       padding: 18px 20px;
     }
-    .exam-rule-box h5 {
-      font-family: Georgia, serif;
-      color: var(--navy);
-      font-size: 17px;
-      margin: 0 0 10px;
-    }
-    .exam-rule-box ul {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 13px;
-      color: #36475e;
-    }
+    .exam-rule-box h5 { font-family: Georgia, serif; color: var(--navy); font-size: 17px; margin: 0 0 10px; }
+    .exam-rule-box ul { margin: 0; padding-left: 18px; font-size: 13px; color: #36475e; }
     .exam-rule-box li { margin: 6px 0; }
 
     /* ===== CAREER OPPORTUNITIES ===== */
@@ -2054,17 +1980,8 @@
       background: rgba(255, 255, 255, 0.13);
       border-color: var(--gold);
     }
-    .career-icon {
-      font-size: 30px;
-      margin-bottom: 10px;
-      display: block;
-    }
-    .career-card h3 {
-      font-size: 14.5px;
-      margin: 0;
-      color: var(--white);
-      line-height: 1.35;
-    }
+    .career-icon { font-size: 30px; margin-bottom: 10px; display: block; }
+    .career-card h3 { font-size: 14.5px; margin: 0; color: var(--white); line-height: 1.35; }
     .career-callout {
       background: var(--crimson);
       border: 2px solid var(--gold);
@@ -2076,16 +1993,8 @@
       gap: 20px;
       flex-wrap: wrap;
     }
-    .career-callout-text strong {
-      display: block;
-      font-size: 18px;
-      color: var(--white);
-      margin-bottom: 4px;
-    }
-    .career-callout-text span {
-      font-size: 13.5px;
-      color: #fde8e8;
-    }
+    .career-callout-text strong { display: block; font-size: 18px; color: var(--white); margin-bottom: 4px; }
+    .career-callout-text span { font-size: 13.5px; color: #fde8e8; }
     .placement-ribbon {
       background: linear-gradient(135deg, var(--gold-light), var(--gold));
       color: var(--navy-dark);
@@ -2099,43 +2008,45 @@
       white-space: nowrap;
     }
 
-    /* ===== CAMPUS FACILITIES ===== */
+    /* ===== CAMPUS FACILITIES WITH PHOTO PREVIEWS ===== */
     .features-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 18px;
     }
     .feature {
-      padding: 24px 20px;
+      padding: 18px;
       background: var(--white);
       border: 1px solid var(--line);
       border-top: 3px solid var(--gold);
       border-radius: var(--radius-sm);
       box-shadow: var(--shadow-sm);
       transition: transform 0.2s;
+      display: flex;
+      flex-direction: column;
     }
     .feature:hover { transform: translateY(-3px); }
+    .feature-photo {
+      width: 100%;
+      height: 118px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-bottom: 12px;
+      border: 1px solid var(--line);
+      cursor: pointer;
+    }
     .feature-icon {
-      width: 46px;
-      height: 46px;
+      width: 42px;
+      height: 42px;
       border-radius: 50%;
       display: grid;
       place-items: center;
       background: var(--gold-pale);
-      font-size: 22px;
-      margin-bottom: 12px;
+      font-size: 20px;
+      margin-bottom: 10px;
     }
-    .feature h3 {
-      font-family: Georgia, serif;
-      color: var(--navy);
-      font-size: 17px;
-      margin: 0 0 6px;
-    }
-    .feature p {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0;
-    }
+    .feature h3 { font-family: Georgia, serif; color: var(--navy); font-size: 16.5px; margin: 0 0 6px; }
+    .feature p { font-size: 13px; color: var(--muted); margin: 0; }
 
     /* ===== INTERACTIVE DOCUMENTS CHECKLIST ===== */
     .documents-section { background: var(--cream); }
@@ -2211,19 +2122,21 @@
       color: #1c4532;
     }
 
-    /* ===== CAMPUS GALLERY ===== */
+    /* ===== CAMPUS GALLERY (ALL 9 ATTACHED IMAGES) ===== */
     .gallery-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
+      gap: 20px;
     }
     .gallery-card {
       position: relative;
       border-radius: var(--radius);
       overflow: hidden;
-      height: 230px;
+      height: 240px;
       box-shadow: var(--shadow-sm);
-      background: var(--navy);
+      background: var(--navy-dark);
+      border: 1px solid var(--line);
+      cursor: pointer;
     }
     .gallery-card img {
       width: 100%;
@@ -2235,19 +2148,54 @@
     .gallery-caption {
       position: absolute;
       inset: auto 0 0 0;
-      padding: 28px 16px 14px;
-      background: linear-gradient(transparent, rgba(10, 29, 56, 0.92));
+      padding: 32px 16px 14px;
+      background: linear-gradient(transparent, rgba(10, 29, 56, 0.94));
       color: var(--white);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .gallery-caption strong {
+      display: block;
       font-size: 14px;
       font-weight: 700;
+      line-height: 1.25;
+    }
+    .gallery-caption small {
+      display: block;
+      font-size: 11px;
+      color: var(--gold-light);
+      margin-top: 2px;
+    }
+    .gallery-zoom-tag {
+      background: rgba(214, 168, 75, 0.92);
+      color: var(--navy-dark);
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 99px;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     /* ===== ADMISSIONS & ENQUIRY FORM ===== */
     .admission {
-      background: linear-gradient(110deg, rgba(10, 29, 56, 0.95), rgba(16, 43, 80, 0.86)),
-                  url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=85') center/cover;
+      background: linear-gradient(110deg, rgba(10, 29, 56, 0.94), rgba(16, 43, 80, 0.88));
       color: var(--white);
+      position: relative;
+      overflow: hidden;
     }
+    .admission-bg-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .admission .container { position: relative; z-index: 2; }
     .admission .section-kicker { color: var(--gold-light); }
     .admission .section-title { color: var(--white); }
     .admission .section-lead { color: #dce6f2; }
@@ -2269,6 +2217,27 @@
       font-size: 13.5px;
       color: #e4ecf6;
     }
+    .admission-preview-card {
+      margin-top: 22px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(240, 203, 122, 0.35);
+      border-radius: var(--radius);
+      padding: 12px;
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 14px;
+      align-items: center;
+      cursor: pointer;
+    }
+    .admission-preview-card img {
+      width: 100%;
+      height: 98px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+    }
+    .admission-preview-card strong { display: block; font-size: 14px; color: var(--gold-light); }
+    .admission-preview-card span { font-size: 12px; color: #dbe6f4; }
+
     .enquiry {
       background: var(--white);
       color: var(--ink);
@@ -2277,25 +2246,10 @@
       box-shadow: var(--shadow);
       border-top: 4px solid var(--gold);
     }
-    .enquiry h3 {
-      font-family: Georgia, serif;
-      font-size: 24px;
-      color: var(--navy);
-      margin: 0 0 6px;
-    }
-    .enquiry > p {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0 0 18px;
-    }
+    .enquiry h3 { font-family: Georgia, serif; font-size: 24px; color: var(--navy); margin: 0 0 6px; }
+    .enquiry > p { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
     .field { margin-bottom: 13px; }
-    .field label {
-      display: block;
-      font-size: 12px;
-      font-weight: 700;
-      color: #36475e;
-      margin-bottom: 5px;
-    }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: #36475e; margin-bottom: 5px; }
     .field input, .field select, .field textarea {
       width: 100%;
       border: 1px solid #d4dce6;
@@ -2323,20 +2277,9 @@
       cursor: pointer;
     }
     .toggle-row input { width: 17px; height: 17px; accent-color: var(--crimson); }
-    .form-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-    .btn-whatsapp {
-      background: #16a34a;
-      color: var(--white);
-    }
-    .btn-whatsapp:hover {
-      background: #15803d;
-      color: var(--white);
-      box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35);
-    }
+    .form-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .btn-whatsapp { background: #16a34a; color: var(--white); }
+    .btn-whatsapp:hover { background: #15803d; color: var(--white); box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35); }
     .form-feedback {
       margin-top: 12px;
       font-size: 12.5px;
@@ -2362,19 +2305,8 @@
       gap: 34px;
       padding-bottom: 42px;
     }
-    .footer-brand-wrap {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-    .footer-brand {
-      font-family: Georgia, serif;
-      font-size: 18px;
-      color: var(--white);
-      font-weight: 700;
-      line-height: 1.2;
-    }
+    .footer-brand-wrap { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .footer-brand { font-family: Georgia, serif; font-size: 18px; color: var(--white); font-weight: 700; line-height: 1.2; }
     .footer-col h4 {
       font-size: 12.5px;
       color: var(--gold-light);
@@ -2382,11 +2314,7 @@
       text-transform: uppercase;
       margin: 0 0 15px;
     }
-    .footer-col p, .footer-col a {
-      font-size: 13px;
-      color: #c4d0df;
-      margin: 8px 0;
-    }
+    .footer-col p, .footer-col a { font-size: 13px; color: #c4d0df; margin: 8px 0; }
     .footer-col a { display: block; transition: color 0.2s; }
     .footer-col a:hover { color: var(--gold-light); }
     .copyright {
@@ -2395,12 +2323,73 @@
       font-size: 12px;
       color: #a9b8ca;
     }
-    .copyright .container {
+    .copyright .container { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    /* ===== LIGHTBOX MODAL FOR CAMPUS PHOTOS ===== */
+    .lightbox-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 250;
+      background: rgba(6, 16, 32, 0.92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox-modal.open { display: flex; }
+    .lightbox-box {
+      width: min(920px, 95vw);
+      background: var(--navy-dark);
+      border: 2px solid var(--gold);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+      position: relative;
+      color: var(--white);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 10;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      background: rgba(10, 29, 56, 0.88);
+      color: var(--white);
+      font-size: 22px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+    .lightbox-close:hover { background: var(--crimson); border-color: var(--crimson); }
+    .lightbox-img-wrap {
+      background: #051020;
+      max-height: 70vh;
       display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .lightbox-img-wrap img {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+    }
+    .lightbox-footer {
+      padding: 16px 22px;
+      background: var(--navy);
+      border-top: 1px solid rgba(214, 168, 75, 0.35);
+      display: flex;
+      align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
       flex-wrap: wrap;
     }
+    .lightbox-footer h4 { font-family: Georgia, serif; font-size: 18px; margin: 0 0 3px; color: var(--white); }
+    .lightbox-footer p { font-size: 12.5px; margin: 0; color: var(--gold-light); }
 
     /* ===== VIDEO REEL MODAL ===== */
     .reel-modal {
@@ -2448,19 +2437,8 @@
       background: #000;
       overflow: hidden;
     }
-    .reel-video-el {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: none;
-    }
-    .reel-motion-player {
-      position: absolute;
-      inset: 0;
-      display: none;
-      overflow: hidden;
-      background: #071426;
-    }
+    .reel-video-el { width: 100%; height: 100%; object-fit: cover; display: none; }
+    .reel-motion-player { position: absolute; inset: 0; display: none; overflow: hidden; background: #071426; }
     .reel-motion-player.active { display: block; }
     .reel-motion-img {
       width: 100%;
@@ -2483,19 +2461,8 @@
       justify-content: space-between;
       background: linear-gradient(180deg, rgba(10, 29, 56, 0.72) 0%, transparent 35%, rgba(10, 29, 56, 0.94) 100%);
     }
-    .reel-progress-bar {
-      width: 82%;
-      height: 4px;
-      background: rgba(255, 255, 255, 0.28);
-      border-radius: 99px;
-      overflow: hidden;
-    }
-    .reel-progress-fill {
-      height: 100%;
-      width: 0%;
-      background: var(--gold-light);
-      transition: width 0.2s linear;
-    }
+    .reel-progress-bar { width: 82%; height: 4px; background: rgba(255, 255, 255, 0.28); border-radius: 99px; overflow: hidden; }
+    .reel-progress-fill { height: 100%; width: 0%; background: var(--gold-light); transition: width 0.2s linear; }
     .reel-caption-box { color: var(--white); }
     .reel-caption-tag {
       display: inline-block;
@@ -2509,24 +2476,9 @@
       border-radius: 99px;
       margin-bottom: 8px;
     }
-    .reel-caption-box h4 {
-      font-family: Georgia, serif;
-      font-size: 21px;
-      margin: 0 0 6px;
-      line-height: 1.2;
-    }
-    .reel-caption-box p {
-      font-size: 13px;
-      color: #e4ecf6;
-      margin: 0 0 12px;
-      line-height: 1.45;
-    }
-    .reel-controls-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
+    .reel-caption-box h4 { font-family: Georgia, serif; font-size: 21px; margin: 0 0 6px; line-height: 1.2; }
+    .reel-caption-box p { font-size: 13px; color: #e4ecf6; margin: 0 0 12px; line-height: 1.45; }
+    .reel-controls-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
     .reel-ctrl-btn {
       background: rgba(255, 255, 255, 0.16);
       color: var(--white);
@@ -2539,11 +2491,11 @@
     }
     .reel-ctrl-btn:hover { background: var(--gold); color: var(--navy-dark); border-color: var(--gold); }
 
-    /* ===== PRINT STYLES FOR HANDBOOK, SYLLABUS, OUTCOMES & CALENDARS PDF EXPORT ===== */
+    /* ===== PRINT STYLES ===== */
     @media print {
       .topbar, .contactbar, header, .hero, .notice-bar, #about, .stats, #chairman, #leadership,
       #programmes, #addon-courses, #tech-videos, #careers, #facilities, #documents, #gallery,
-      #admissions, footer, .handbook-sidebar, .handbook-actions, .reel-modal,
+      #admissions, footer, .handbook-sidebar, .handbook-actions, .reel-modal, .lightbox-modal,
       .prog-switcher, .acad-subtabs, .sem-bar, #printSyllabusBtn, #printOutcomesBtn,
       #printAcadCalBtn, #printExamCalBtn {
         display: none !important;
@@ -2628,30 +2580,21 @@
       .topbar .container, .contactbar .container { justify-content: center; text-align: center; }
       .brand-logo { width: 52px; height: 52px; }
       .brand-text { font-size: 14.5px; }
-      .about-grid, .admission-grid, .cred-grid, .assoc-grid, .hb-cards-row, .subject-grid, .prog-switcher, .pso-bba-layout, .exam-timing-grid { grid-template-columns: 1fr; gap: 16px; }
+      .about-grid, .admission-grid, .cred-grid, .assoc-grid, .hb-cards-row, .subject-grid, .prog-switcher, .pso-bba-layout, .exam-timing-grid, .office-banner-strip, .admission-preview-card { grid-template-columns: 1fr; gap: 16px; }
       .cal-highlights { grid-template-columns: 1fr; }
       .pso-bba-icons { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 12px; }
       .pso-bca-row { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 10px; }
       .doc-poster { padding: 20px 16px; }
-      .about-photo { min-height: 280px; }
+      .about-photo, .about-photo img.about-main-img { min-height: 270px; }
       .pillars, .stats-grid, .careers-grid, .gallery-grid, .doc-grid, .form-actions { grid-template-columns: 1fr; }
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
       .program-card { grid-template-columns: 1fr; }
-      .program-image { min-height: 180px; }
+      .program-image-wrap { min-height: 190px; }
       .features-grid, .footer-grid, .addon-grid, .reels-grid { grid-template-columns: 1fr; }
       .exec-body, .chairman-msg-body, .handbook-content, .acad-body { padding: 22px 18px; }
     }
   </style>
 </head>
-<script>
-  document.addEventListener('contextmenu', function (e) { e.preventDefault(); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'F12') e.preventDefault();
-    if (e.ctrlKey && (e.key.toLowerCase() === 'u' || e.key.toLowerCase() === 's' || (e.shiftKey && ['i', 'j', 'c'].includes(e.key.toLowerCase())))) {
-      e.preventDefault();
-    }
-  });
-</script>
 <body>
 
   <!-- ===== REUSABLE PCHE INLINE SVG CREST DEFINITION ===== -->
@@ -2720,6 +2663,7 @@
         <a href="#academic-calendar" style="color:var(--gold-light);font-weight:700;">&#128197; Academic Calendar</a>
         <a href="#exam-calendar" style="color:var(--gold-light);font-weight:700;">&#128221; Exam Calendar</a>
         <a href="#handbook" style="color:var(--gold-light);font-weight:700;">&#128214; Handbook 2025-26</a>
+        <a href="#gallery" style="color:var(--gold-light);font-weight:700;">&#128247; Campus Photos</a>
         <a href="#admissions">Admission Enquiry</a>
       </div>
     </div>
@@ -2784,7 +2728,7 @@
             </div>
           </li>
           <li><a href="#documents">Documents</a></li>
-          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#gallery">Campus Gallery</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -2796,34 +2740,55 @@
   <main>
     <!-- ===== HERO SLIDER ===== -->
     <section class="hero" id="home" style="padding:0;">
-      <article class="slide active" style="background-image:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=85');">
+      <!-- Slide 1: College_Front.png -->
+      <article class="slide active">
+        <img
+          class="slide-bg-img"
+          src="College_Front.png"
+          alt="Patna College of Higher Education Main Campus Building Front View"
+          onerror="this.src='https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1920&q=85'"
+        >
         <div class="hero-content">
           <div>
             <span class="eyebrow">ADMISSION OPEN &bull; BCA &amp; BBA</span>
             <h1>Learn, Experience &amp; Execute Your Future.</h1>
-            <p>Patna College of Higher Education — Approved by AICTE (New Delhi) &amp; Affiliated by Aryabhatta Knowledge University (AKU), Patna. Industry-ready undergraduate education in Computer Applications &amp; Management.</p>
+            <p>Patna College of Higher Education — Approved by AICTE (New Delhi) &amp; Affiliated by AKU (Patna). Industry-ready undergraduate education in Computer Applications &amp; Management.</p>
             <div class="hero-actions">
               <a class="btn" href="#admissions">Apply for Admission &#8599;</a>
-              <a class="btn-outline" href="#handbook">Read Handbook 2025-26</a>
+              <a class="btn-outline" href="#gallery">Explore Campus Photos (9)</a>
             </div>
           </div>
           <aside class="hero-card">
+            <img
+              src="College_Front.png"
+              alt="PCHE Main Campus Building Front View"
+              class="hero-card-thumb"
+              data-lightbox="College_Front.png"
+              data-lb-title="Main Campus Building Front View (College_Front.png)"
+              data-lb-desc="Patna College of Higher Education — Near Bhootnath Metro Station, Patna-800030"
+              onerror="this.src='https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80'"
+            >
             <span class="tag">OFFICIAL HIGHLIGHTS</span>
             <h2>3-Year Undergraduate Degree</h2>
             <p>Build a career-ready foundation with modern labs, mentorship, and placement support.</p>
             <ul>
               <li><strong>BCA &amp; BBA</strong> (3-Year Full-Time Degree)</li>
-              <li>Approved by <strong>AICTE (New Delhi)</strong></li>
-              <li>Affiliated by <strong>AKU (Patna)</strong></li>
-              <li><strong>12+ Industry Add-On Courses</strong></li>
-              <li><strong>100% Campus Placement Assistance</strong></li>
+              <li>Approved by <strong>AICTE (New Delhi)</strong> &amp; Affiliated by <strong>AKU (Patna)</strong></li>
+              <li><strong>12+ Industry Add-On Courses</strong> &amp; <strong>100% Placement Assistance</strong></li>
             </ul>
             <a class="hero-card-link" href="#handbook">View Student Handbook 2025-26 &rarr;</a>
           </aside>
         </div>
       </article>
 
-      <article class="slide" style="background-image:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=85');">
+      <!-- Slide 2: Reception.png & BSCC Yojana -->
+      <article class="slide">
+        <img
+          class="slide-bg-img"
+          src="Reception.png"
+          alt="Patna College of Higher Education Admission and Reception Desk"
+          onerror="this.src='https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1920&q=85'"
+        >
         <div class="hero-content">
           <div>
             <span class="eyebrow gold-pill">BIHAR STUDENT CREDIT CARD YOJANA</span>
@@ -2835,9 +2800,18 @@
             </div>
           </div>
           <aside class="hero-card">
-            <span class="tag">STUDENT SUPPORT SCHEME</span>
+            <img
+              src="Reception.png"
+              alt="Admission and Reception Desk at PCHE"
+              class="hero-card-thumb"
+              data-lightbox="Reception.png"
+              data-lb-title="Admission & Reception Desk (Reception.png)"
+              data-lb-desc="Dedicated Admission & Bihar Student Credit Card Counseling Desk at PCHE Patna"
+              onerror="this.src='https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80'"
+            >
+            <span class="tag">ADMISSION &amp; RECEPTION DESK</span>
             <h2>Free Education, Hostel &amp; Mess Support</h2>
-            <p>Pursue your higher education dreams without financial barriers through Bihar Student Credit Card Yojana.</p>
+            <p>Visit our Reception &amp; Admission Desk for step-by-step Bihar Student Credit Card guidance.</p>
             <ul>
               <li>Tuition, Hostel &amp; Mess covered via BSCC</li>
               <li>Dedicated documentation assistance desk</li>
@@ -2848,10 +2822,17 @@
         </div>
       </article>
 
-      <article class="slide" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1920&q=85');">
+      <!-- Slide 3: Lab.png & Leadership -->
+      <article class="slide">
+        <img
+          class="slide-bg-img"
+          src="Lab.png"
+          alt="Patna College of Higher Education High-Tech Computer Lab"
+          onerror="this.src='https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1920&q=85'"
+        >
         <div class="hero-content">
           <div>
-            <span class="eyebrow">GUIDED BY VISIONARY LEADERSHIP</span>
+            <span class="eyebrow">HIGH-TECH LABS &amp; VISIONARY LEADERSHIP</span>
             <h1>Your Success Is Our Mission.</h1>
             <p>Led by Chairman Mr. Sanjay Kumar and Managing Director &amp; Principal Mr. Sanu Kumar (11+ years of combined academic &amp; IT industry experience), preparing students for high-growth careers in Tech, AI, Management, and Education.</p>
             <div class="hero-actions">
@@ -2860,15 +2841,24 @@
             </div>
           </div>
           <aside class="hero-card">
-            <span class="tag">ACADEMIC LEADERSHIP</span>
-            <h2>Guided by Industry &amp; Academic Experts</h2>
+            <img
+              src="Lab.png"
+              alt="High-Tech Computer Lab at PCHE"
+              class="hero-card-thumb"
+              data-lightbox="Lab.png"
+              data-lb-title="High-Tech Computer Lab (Lab.png)"
+              data-lb-desc="Modern workstations for BCA, AI/ML, Big Data, Web Dev & Software Engineering"
+              onerror="this.src='https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80'"
+            >
+            <span class="tag">ACADEMIC &amp; LAB EXCELLENCE</span>
+            <h2>Hands-On Computing &amp; Mentorship</h2>
             <p>Combining visionary governance with practical execution in Computer Applications &amp; Management.</p>
             <ul>
               <li>High-Tech Computer Labs &amp; 24&times;7 Wi-Fi</li>
               <li>Industrial Collaborations &amp; Workshops</li>
               <li>100% Campus Placement Assistance</li>
             </ul>
-            <a class="hero-card-link" href="#admissions">Connect with Admission Desk &rarr;</a>
+            <a class="hero-card-link" href="#gallery">Inspect All 9 Campus Photos &rarr;</a>
           </aside>
         </div>
       </article>
@@ -2886,8 +2876,8 @@
       <div class="ticker">
         <div class="ticker-track">
           ADMISSIONS OPEN FOR BCA &amp; BBA (3-Year Degree) &nbsp;&bull;&nbsp;
-          NEW: Separate Academic Calendar 2025-26, Examination Calendar 2025-26, BBA &amp; BCA Syllabus, POs/PSOs/COs &amp; Student Handbook Now Live &nbsp;&bull;&nbsp;
-          12+ Industry Add-On Courses: Full Stack, App Dev, AI/ML, Cyber Security, Ethical Hacking, Robotics, Cloud, Big Data, Blockchain, Power BI &amp; Tally &nbsp;&bull;&nbsp;
+          NEW: All 9 Official PCHE Campus Photographs Integrated with Full-Screen Lightbox Viewer &nbsp;&bull;&nbsp;
+          Academic Calendar 2025-26, Examination Calendar 2025-26, BBA &amp; BCA Syllabus, POs/PSOs/COs &amp; Student Handbook Live &nbsp;&bull;&nbsp;
           पढ़ना, रहना एवं खाना बिल्कुल मुफ़्त — बिहार स्टूडेंट क्रेडिट कार्ड योजना के माध्यम से &nbsp;&bull;&nbsp;
           Call Admission Desk: 9386107090, 9296788041, 9296788043
         </div>
@@ -2897,17 +2887,29 @@
     <!-- ===== ABOUT SECTION ===== -->
     <section id="about">
       <div class="container about-grid">
-        <div class="about-photo">
+        <div
+          class="about-photo"
+          data-lightbox="College_Front.png"
+          data-lb-title="Main Campus Building Front View (College_Front.png)"
+          data-lb-desc="Patna College of Higher Education — Near Bhootnath Metro Station, Patna-800030, Bihar"
+          title="Click to enlarge campus building photo"
+        >
+          <img
+            class="about-main-img"
+            src="College_Front.png"
+            alt="Patna College of Higher Education Main Campus Building Front View"
+            onerror="this.src='https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=85'"
+          >
           <div class="photo-caption">
-            <strong>Patna College of Higher Education</strong>
-            <span>Near Bhootnath Metro Station, Patna-800030, Bihar</span>
+            <strong>Patna College of Higher Education (Click to Zoom)</strong>
+            <span>Main Campus Building Front View &bull; Near Bhootnath Metro Station, Patna-800030</span>
           </div>
         </div>
         <div>
           <span class="section-kicker">ABOUT PCHE</span>
           <h2 class="section-title">Empowering Students to Learn, Experience &amp; Execute.</h2>
           <p class="section-lead" style="margin-bottom:16px;">
-            Patna College of Higher Education (PCHE) is committed to delivering career-focused undergraduate education in Computer Applications (BCA) and Business Administration (BBA). With smart classrooms, high-tech computer labs, and strong industry orientation, we transform ambitious students into skilled professionals.
+            Patna College of Higher Education (PCHE) is committed to delivering career-focused undergraduate education in Computer Applications (BCA) and Business Administration (BBA). With smart classrooms, high-tech computer labs, smart library, seminar hall, and dedicated placement cell, we transform ambitious students into skilled professionals.
           </p>
           <div class="approval-badges">
             <span class="badge-chip">&#9989; Approved by AICTE (New Delhi)</span>
@@ -2927,7 +2929,10 @@
               <p>100% placement assistance to launch successful careers.</p>
             </div>
           </div>
-          <a class="text-link" href="#handbook">Read Official Student Handbook 2025-26 &rarr;</a>
+          <div style="display:flex;gap:18px;flex-wrap:wrap;">
+            <a class="text-link" href="#gallery">View All 9 Campus Photos &rarr;</a>
+            <a class="text-link" href="#handbook" style="color:var(--navy);">Read Student Handbook 2025-26 &rarr;</a>
+          </div>
         </div>
       </div>
     </section>
@@ -2998,9 +3003,22 @@
             <p>
               In today's rapidly evolving world of Artificial Intelligence, Software Engineering, Data Science, and Digital Business, a degree alone is not enough. Guided by our motto, <em>"Learn, Experience &amp; Execute,"</em> PCHE is dedicated to bridging the gap between classroom academics and real-world industry expectations—combining AICTE-approved, AKU-affiliated curricula with high-tech labs, smart classrooms, and dedicated placement support.
             </p>
-            <p>
-              Our goal is to nurture not only skilled professionals, but also ethical, confident leaders ready to excel in IT, management, entrepreneurship, and public service. I warmly invite you to join the PCHE family, where <em>"Your Success, Our Mission"</em> guides every step of your academic journey.
-            </p>
+
+            <div class="office-banner-strip">
+              <img
+                src="Principle_Chairmen_Office.png"
+                alt="Principal and Chairman Office at Patna College of Higher Education"
+                data-lightbox="Principle_Chairmen_Office.png"
+                data-lb-title="Principal & Chairman Office (Principle_Chairmen_Office.png)"
+                data-lb-desc="Executive Leadership & Academic Governance Chamber at PCHE, Patna"
+                onerror="this.src='https://placehold.co/400x250/102b50/f0cb7a?text=Principal+%26+Chairman+Office'"
+              >
+              <div>
+                <h5>Principal &amp; Chairman Office (`Principle_Chairmen_Office.png`)</h5>
+                <p>Executive leadership chamber dedicated to academic policy, student mentorship, AICTE/AKU compliance, and institutional excellence in Patna.</p>
+                <a class="text-link" href="#leadership">Explore Leadership &amp; Credentials &rarr;</a>
+              </div>
+            </div>
 
             <div class="chairman-signature">
               <div>
@@ -3181,11 +3199,23 @@
 
         <div class="program-grid">
           <article class="program-card" id="bca">
-            <div class="program-image" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85');"></div>
+            <div
+              class="program-image-wrap"
+              data-lightbox="Lab.png"
+              data-lb-title="High-Tech Computer Lab for BCA (Lab.png)"
+              data-lb-desc="Practical computing workstations at Patna College of Higher Education"
+              title="Click to enlarge BCA lab photo"
+            >
+              <img
+                src="Lab.png"
+                alt="High-Tech Computer Lab at Patna College of Higher Education for BCA"
+                onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85'"
+              >
+            </div>
             <div class="program-body">
               <span class="program-code">UNDERGRADUATE IT PROGRAMME</span>
               <h3>BCA (Bachelor of Computer Application)</h3>
-              <p>Master software development, web design, databases, Python, Java, Big Data, Cybersecurity, and Artificial Intelligence through hands-on lab training.</p>
+              <p>Master software development, web design, databases, Python, Java, Big Data, Cybersecurity, and Artificial Intelligence through hands-on training in our High-Tech Computer Lab.</p>
               <div class="program-meta">
                 <span>Duration: 3 Years</span>
                 <span>AICTE Approved</span>
@@ -3200,11 +3230,23 @@
           </article>
 
           <article class="program-card" id="bba">
-            <div class="program-image" style="background-image:url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85');"></div>
+            <div
+              class="program-image-wrap"
+              data-lightbox="Administritive_placementCell.png"
+              data-lb-title="Administrative & Placement Cell for BBA (Administritive_placementCell.png)"
+              data-lb-desc="Corporate training, management mentoring & campus placement cell at PCHE"
+              title="Click to enlarge BBA placement & admin office photo"
+            >
+              <img
+                src="Administritive_placementCell.png"
+                alt="Administrative and Placement Cell at Patna College of Higher Education for BBA"
+                onerror="this.src='https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=85'"
+              >
+            </div>
             <div class="program-body">
               <span class="program-code">UNDERGRADUATE MANAGEMENT PROGRAMME</span>
               <h3>BBA (Bachelor of Business Administration)</h3>
-              <p>Develop corporate leadership, digital marketing, finance, HR, communication, and entrepreneurship skills tailored for modern business enterprises.</p>
+              <p>Develop corporate leadership, digital marketing, finance, HR, communication, and entrepreneurship skills tailored for modern business enterprises and placement readiness.</p>
               <div class="program-meta">
                 <span>Duration: 3 Years</span>
                 <span>AICTE Approved</span>
@@ -3262,7 +3304,7 @@
       </div>
     </section>
 
-    <!-- ===== SEPARATE SECTION 2: OFFICIAL POs, PSOs & COs (ATTACHED POSTER & TABLE FORMAT) ===== -->
+    <!-- ===== SEPARATE SECTION 2: OFFICIAL POs, PSOs & COs ===== -->
     <section class="outcomes-section" id="outcomes-section">
       <div class="container">
         <span class="section-kicker">OUTCOME-BASED EDUCATION (OBE)</span>
@@ -3325,7 +3367,7 @@
         <div class="addon-grid" id="addonGrid">
           <article class="addon-card" data-category="software">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Full Stack Web Development" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Full+Stack+Development'">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Full Stack Web Development" loading="lazy" onerror="this.src='Lab.png'">
               <span class="addon-badge">Software &amp; Web</span>
             </div>
             <div class="addon-body">
@@ -3338,7 +3380,7 @@
 
           <article class="addon-card" data-category="software">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="Mobile App Development" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=App+Development'">
+              <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="Mobile App Development" loading="lazy" onerror="this.src='Lab.png'">
               <span class="addon-badge">Mobile Tech</span>
             </div>
             <div class="addon-body">
@@ -3351,7 +3393,7 @@
 
           <article class="addon-card" data-category="ai-data">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="Artificial Intelligence and Machine Learning" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=AI+%26+Machine+Learning'">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="Artificial Intelligence and Machine Learning" loading="lazy" onerror="this.src='Lab (1).png'">
               <span class="addon-badge">AI &amp; Future Tech</span>
             </div>
             <div class="addon-body">
@@ -3364,7 +3406,7 @@
 
           <article class="addon-card" data-category="ai-data">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Big Data and Hadoop Development" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Big+Data+%26+Hadoop'">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Big Data and Hadoop Development" loading="lazy" onerror="this.src='Lab (1).png'">
               <span class="addon-badge">Enterprise Data</span>
             </div>
             <div class="addon-body">
@@ -3377,7 +3419,7 @@
 
           <article class="addon-card" data-category="ai-data">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Power BI and Data Analytics" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Power+BI+%26+Analytics'">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Power BI and Data Analytics" loading="lazy" onerror="this.src='Lab.png'">
               <span class="addon-badge">Business Intelligence</span>
             </div>
             <div class="addon-body">
@@ -3390,7 +3432,7 @@
 
           <article class="addon-card" data-category="security-cloud">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Cyber Security Training" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Cyber+Security'">
+              <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Cyber Security Training" loading="lazy" onerror="this.src='Lab.png'">
               <span class="addon-badge">Security</span>
             </div>
             <div class="addon-body">
@@ -3403,7 +3445,7 @@
 
           <article class="addon-card" data-category="security-cloud">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="Ethical Hacking and Penetration Testing" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Ethical+Hacking'">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80" alt="Ethical Hacking and Penetration Testing" loading="lazy" onerror="this.src='Lab (1).png'">
               <span class="addon-badge">Pen-Testing</span>
             </div>
             <div class="addon-body">
@@ -3416,7 +3458,7 @@
 
           <article class="addon-card" data-category="security-cloud">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="Cloud Computing AWS Azure" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Cloud+Computing'">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="Cloud Computing AWS Azure" loading="lazy" onerror="this.src='Lab.png'">
               <span class="addon-badge">Cloud &amp; DevOps</span>
             </div>
             <div class="addon-body">
@@ -3429,7 +3471,7 @@
 
           <article class="addon-card" data-category="security-cloud">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=800&q=80" alt="Blockchain Technology" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Blockchain+Technology'">
+              <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=800&q=80" alt="Blockchain Technology" loading="lazy" onerror="this.src='Lab (1).png'">
               <span class="addon-badge">Web3 &amp; Ledger</span>
             </div>
             <div class="addon-body">
@@ -3442,7 +3484,7 @@
 
           <article class="addon-card" data-category="robotics-biz">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" alt="Robotics and IoT Engineering" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Robotics+%26+IoT'">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80" alt="Robotics and IoT Engineering" loading="lazy" onerror="this.src='Classroom.png'">
               <span class="addon-badge">Hardware &amp; IoT</span>
             </div>
             <div class="addon-body">
@@ -3455,7 +3497,7 @@
 
           <article class="addon-card" data-category="robotics-biz">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80" alt="Tally Prime with GST Accounting" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Tally+Prime+%26+GST'">
+              <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80" alt="Tally Prime with GST Accounting" loading="lazy" onerror="this.src='Classroom.png'">
               <span class="addon-badge">Finance &amp; Accounting</span>
             </div>
             <div class="addon-body">
@@ -3468,7 +3510,7 @@
 
           <article class="addon-card" data-category="robotics-biz">
             <div class="addon-thumb">
-              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Digital Marketing and SEO" loading="lazy" onerror="this.src='https://placehold.co/800x450/102b50/f0cb7a?text=Digital+Marketing'">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Digital Marketing and SEO" loading="lazy" onerror="this.src='Seminar_hall.png'">
               <span class="addon-badge">Growth &amp; Business</span>
             </div>
             <div class="addon-body">
@@ -3491,38 +3533,38 @@
 
         <div class="reels-grid">
           <div class="reel-card" data-reel="0" role="button" tabindex="0" aria-label="Play Full Stack and App Development Short Video">
-            <img class="reel-poster" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80" alt="Full Stack &amp; App Dev Reel" loading="lazy">
+            <img class="reel-poster" src="Lab.png" alt="Full Stack &amp; App Dev Reel — High-Tech Computer Lab" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=700&q=80'">
             <div class="reel-overlay">
               <div class="reel-top"><span class="reel-pill">&#9654; SHORT REEL</span><span class="reel-duration">0:30</span></div>
               <div class="reel-play-btn" aria-hidden="true">&#9654;</div>
-              <div class="reel-info"><h3>Full Stack &amp; App Dev Lab</h3><p>Coding live web portals &amp; Android/Flutter apps at PCHE.</p></div>
+              <div class="reel-info"><h3>Full Stack &amp; App Dev Lab</h3><p>Coding live web portals &amp; Android/Flutter apps in Lab.png.</p></div>
             </div>
           </div>
 
           <div class="reel-card" data-reel="1" role="button" tabindex="0" aria-label="Play AI, ML, Big Data and Cloud Computing Short Video">
-            <img class="reel-poster" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80" alt="AI/ML &amp; Big Data Reel" loading="lazy">
+            <img class="reel-poster" src="Lab (1).png" alt="AI/ML &amp; Big Data Reel — Practical Computing Wing" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=700&q=80'">
             <div class="reel-overlay">
               <div class="reel-top"><span class="reel-pill">&#9654; SHORT REEL</span><span class="reel-duration">0:35</span></div>
               <div class="reel-play-btn" aria-hidden="true">&#9654;</div>
-              <div class="reel-info"><h3>AI/ML, Big Data &amp; Cloud</h3><p>Hadoop clusters, Python AI models &amp; AWS/Azure deployment.</p></div>
+              <div class="reel-info"><h3>AI/ML, Big Data &amp; Cloud</h3><p>Hadoop clusters, Python AI models &amp; practical lab sessions.</p></div>
             </div>
           </div>
 
           <div class="reel-card" data-reel="2" role="button" tabindex="0" aria-label="Play Cyber Security, Ethical Hacking and Blockchain Short Video">
-            <img class="reel-poster" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80" alt="Cyber Security &amp; Ethical Hacking Reel" loading="lazy">
+            <img class="reel-poster" src="Smart_Library.png" alt="Cyber Security &amp; Smart Library Research Reel" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=80'">
             <div class="reel-overlay">
               <div class="reel-top"><span class="reel-pill">&#9654; SHORT REEL</span><span class="reel-duration">0:30</span></div>
               <div class="reel-play-btn" aria-hidden="true">&#9654;</div>
-              <div class="reel-info"><h3>Cyber Security &amp; Blockchain</h3><p>Ethical hacking simulations, Kali Linux &amp; Web3 smart contracts.</p></div>
+              <div class="reel-info"><h3>Cyber Security &amp; Smart Library</h3><p>Ethical hacking simulations, Web3 &amp; digital research wing.</p></div>
             </div>
           </div>
 
           <div class="reel-card" data-reel="3" role="button" tabindex="0" aria-label="Play Robotics, Power BI and Tally Prime Short Video">
-            <img class="reel-poster" src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=700&q=80" alt="Robotics, Power BI &amp; Tally Reel" loading="lazy">
+            <img class="reel-poster" src="Classroom.png" alt="Robotics, Power BI &amp; Tally Reel — Smart Classroom" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=700&q=80'">
             <div class="reel-overlay">
               <div class="reel-top"><span class="reel-pill">&#9654; SHORT REEL</span><span class="reel-duration">0:30</span></div>
               <div class="reel-play-btn" aria-hidden="true">&#9654;</div>
-              <div class="reel-info"><h3>Robotics, Power BI &amp; Tally</h3><p>Arduino bots, Power BI dashboards &amp; Tally Prime GST training.</p></div>
+              <div class="reel-info"><h3>Robotics, Power BI &amp; Tally</h3><p>Smart panel lectures, Power BI dashboards &amp; Tally Prime GST.</p></div>
             </div>
           </div>
         </div>
@@ -3551,7 +3593,6 @@
           </div>
 
           <div class="handbook-layout">
-            <!-- Sidebar Chapters -->
             <aside class="handbook-sidebar" aria-label="Handbook Chapters">
               <div class="handbook-sidebar-title">Handbook Contents</div>
               <button class="hb-nav-btn active" data-hb="hb-intro"><span class="hb-nav-num">00</span> Preamble, Vision &amp; Mission</button>
@@ -3562,9 +3603,7 @@
               <button class="hb-nav-btn" data-hb="hb-ch5"><span class="hb-nav-num">05</span> Committees &amp; Calendar 2025-26</button>
             </aside>
 
-            <!-- Handbook Reader Content -->
             <div class="handbook-content">
-              <!-- Chapter 0: Intro, Preamble, Vision & Mission -->
               <article class="hb-chapter active" id="hb-intro">
                 <span class="hb-chapter-tag">INSTITUTIONAL PROFILE &bull; EFFECTIVE JULY 2025</span>
                 <h4>Preamble, Vision, Mission &amp; Institutional Profile</h4>
@@ -3600,7 +3639,6 @@
                 </table>
               </article>
 
-              <!-- Chapter 1: Code of Conduct & Anti-Ragging -->
               <article class="hb-chapter" id="hb-ch1">
                 <span class="hb-chapter-tag">CHAPTER 1 &bull; STUDENT DISCIPLINE</span>
                 <h4>Code of Conduct &amp; Anti-Ragging Policy</h4>
@@ -3641,7 +3679,6 @@
                 </p>
               </article>
 
-              <!-- Chapter 2: Attendance, Library, Computer Lab & Hostel Rules -->
               <article class="hb-chapter" id="hb-ch2">
                 <span class="hb-chapter-tag">CHAPTER 2 &bull; CAMPUS REGULATIONS</span>
                 <h4>Attendance, Library, Computer Lab &amp; Hostel Rules</h4>
@@ -3674,7 +3711,6 @@
                 </ul>
               </article>
 
-              <!-- Chapter 3: Academic & Examination Regulations -->
               <article class="hb-chapter" id="hb-ch3">
                 <span class="hb-chapter-tag">CHAPTER 3 &bull; EXAMINATIONS &amp; EVALUATION</span>
                 <h4>Academic &amp; Examination Regulations (AKU Pattern)</h4>
@@ -3702,7 +3738,6 @@
                 </table>
               </article>
 
-              <!-- Chapter 4: Admissions, BSCC & Programmes -->
               <article class="hb-chapter" id="hb-ch4">
                 <span class="hb-chapter-tag">CHAPTER 4 &bull; ADMISSIONS &amp; PROGRAMMES</span>
                 <h4>UG Admissions, BSCC Yojana &amp; Add-On Courses</h4>
@@ -3727,7 +3762,6 @@
                 </p>
               </article>
 
-              <!-- Chapter 5: Committees & Academic Calendar 2025-26 -->
               <article class="hb-chapter" id="hb-ch5">
                 <span class="hb-chapter-tag">CHAPTER 5 &bull; GOVERNANCE &amp; CALENDAR</span>
                 <h4>Institutional Committees &amp; Academic Calendar 2025&ndash;26</h4>
@@ -3843,22 +3877,69 @@
       </div>
     </section>
 
-    <!-- ===== CAMPUS FACILITIES ===== -->
+    <!-- ===== CAMPUS FACILITIES (LINKED WITH ATTACHED PHOTOS) ===== -->
     <section id="facilities">
       <div class="container">
         <span class="section-kicker">INFRASTRUCTURE &amp; SUPPORT</span>
         <h2 class="section-title">World-Class Campus Facilities</h2>
-        <p class="section-lead">Everything students need for focused learning, practical innovation, and comfortable campus life in Patna.</p>
+        <p class="section-lead">Everything students need for focused learning, practical innovation, and comfortable campus life in Patna. Click any facility photo to view full size.</p>
 
         <div class="features-grid">
-          <div class="feature"><div class="feature-icon">&#127979;</div><h3>Smart Classrooms</h3><p>Audio-visual enabled interactive classrooms for engaging lectures and presentations.</p></div>
-          <div class="feature"><div class="feature-icon">&#128187;</div><h3>High-Tech Computer Lab</h3><p>Modern workstations with latest programming, database, and analytics tools.</p></div>
-          <div class="feature"><div class="feature-icon">&#128218;</div><h3>Smart Library</h3><p>Rich collection of academic textbooks, reference journals, and digital resources.</p></div>
-          <div class="feature"><div class="feature-icon">&#127968;</div><h3>Well Maintained Hostel &amp; Mess Facility</h3><p>Clean, comfortable student accommodation with nutritious daily meals.</p></div>
-          <div class="feature"><div class="feature-icon">&#128246;</div><h3>24&times;7 Wi-Fi Facility</h3><p>High-speed campus-wide internet connectivity for uninterrupted research and coding.</p></div>
-          <div class="feature"><div class="feature-icon">&#128249;</div><h3>CCTV Surveillance</h3><p>Round-the-clock monitored campus ensuring a safe and disciplined environment.</p></div>
-          <div class="feature"><div class="feature-icon">&#129309;</div><h3>Industrial Collaborations</h3><p>Industry workshops, guest lectures, and practical exposure with tech experts.</p></div>
-          <div class="feature"><div class="feature-icon">&#128188;</div><h3>100% Campus Placement Assistance</h3><p>Dedicated career cell for resume building, interview prep, and placement drives.</p></div>
+          <div class="feature">
+            <img src="Classroom.png" alt="Smart Interactive Classroom at PCHE" class="feature-photo" data-lightbox="Classroom.png" data-lb-title="Smart Interactive Classroom (Classroom.png)" data-lb-desc="Digital smart board & ergonomic seating in PCHE classrooms" onerror="this.src='https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#127979;</div>
+            <h3>Smart Classrooms</h3>
+            <p>Digital panel &amp; audio-visual enabled interactive classrooms for engaging lectures.</p>
+          </div>
+
+          <div class="feature">
+            <img src="Lab.png" alt="High-Tech Computer Lab at PCHE" class="feature-photo" data-lightbox="Lab.png" data-lb-title="High-Tech Computer Lab (Lab.png)" data-lb-desc="Modern workstations with latest programming, database & analytics software" onerror="this.src='https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#128187;</div>
+            <h3>High-Tech Computer Lab</h3>
+            <p>Modern workstations with latest programming, database, and analytics tools.</p>
+          </div>
+
+          <div class="feature">
+            <img src="Smart_Library.png" alt="Smart Library at PCHE" class="feature-photo" data-lightbox="Smart_Library.png" data-lb-title="Smart Library & Reading Room (Smart_Library.png)" data-lb-desc="Digital kiosk, reference books & quiet reading hall at PCHE" onerror="this.src='https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#128218;</div>
+            <h3>Smart Library</h3>
+            <p>Rich collection of academic textbooks, digital kiosk, reference journals, and study space.</p>
+          </div>
+
+          <div class="feature">
+            <img src="Seminar_hall.png" alt="Seminar Hall at PCHE" class="feature-photo" data-lightbox="Seminar_hall.png" data-lb-title="Seminar & Conference Hall (Seminar_hall.png)" data-lb-desc="Auditorium & seminar hall for workshops, guest talks & presentations" onerror="this.src='https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#127908;</div>
+            <h3>Seminar &amp; Conference Hall</h3>
+            <p>Spacious auditorium equipped for technical workshops, seminars, and student events.</p>
+          </div>
+
+          <div class="feature">
+            <img src="Lab (1).png" alt="Additional Computer Lab and Practical Wing at PCHE" class="feature-photo" data-lightbox="Lab (1).png" data-lb-title="Computer Lab & Practical Wing (Lab (1).png)" data-lb-desc="Dedicated practical training lab for coding, software & lab courses" onerror="this.src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#128246;</div>
+            <h3>24&times;7 Wi-Fi &amp; Practical Wing</h3>
+            <p>High-speed campus-wide internet connectivity for uninterrupted research and coding.</p>
+          </div>
+
+          <div class="feature">
+            <img src="Principle_Chairmen_Office.png" alt="Principal and Chairman Office at PCHE" class="feature-photo" data-lightbox="Principle_Chairmen_Office.png" data-lb-title="Principal & Chairman Office (Principle_Chairmen_Office.png)" data-lb-desc="Leadership & administration office at PCHE" onerror="this.src='https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#128249;</div>
+            <h3>CCTV Surveillance &amp; Governance</h3>
+            <p>Round-the-clock monitored campus ensuring a safe, disciplined, and accountable environment.</p>
+          </div>
+
+          <div class="feature">
+            <img src="Reception.png" alt="Reception and Admission Desk at PCHE" class="feature-photo" data-lightbox="Reception.png" data-lb-title="Admission & Reception Desk (Reception.png)" data-lb-desc="Front-desk assistance for admissions, BSCC & student enquiries" onerror="this.src='https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#129309;</div>
+            <h3>Hostel, Mess &amp; BSCC Desk</h3>
+            <p>Clean hostel &amp; mess guidance plus industrial workshops and BSCC documentation support.</p>
+          </div>
+
+          <div class="feature">
+            <img src="Administritive_placementCell.png" alt="Administrative and Placement Cell at PCHE" class="feature-photo" data-lightbox="Administritive_placementCell.png" data-lb-title="Administrative & Placement Cell (Administritive_placementCell.png)" data-lb-desc="Dedicated placement cell for career counseling, interviews & hiring drives" onerror="this.src='https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=600&q=80'">
+            <div class="feature-icon">&#128188;</div>
+            <h3>100% Campus Placement Assistance</h3>
+            <p>Dedicated career cell for resume building, interview prep, and placement drives.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -3895,26 +3976,107 @@
       </div>
     </section>
 
-    <!-- ===== CAMPUS GALLERY ===== -->
+    <!-- ===== CAMPUS GALLERY (ALL 9 ATTACHED PHOTOGRAPHS) ===== -->
     <section id="gallery">
       <div class="container">
-        <span class="section-kicker">LIFE AT PCHE</span>
+        <span class="section-kicker">LIFE AT PCHE &bull; 9 OFFICIAL CAMPUS PHOTOS</span>
         <h2 class="section-title">Campus Gallery</h2>
-        <p class="section-lead">Explore our vibrant academic spaces, labs, library, hostel, sports, and cultural celebrations.</p>
+        <p class="section-lead">Explore all 9 official campus photographs of Patna College of Higher Education. Click any photo to open the full-screen lightbox viewer.</p>
 
         <div class="gallery-grid">
-          <div class="gallery-card"><img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="High-Tech Computer Lab" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Computer+Lab'"><div class="gallery-caption">High-Tech Computer Lab</div></div>
-          <div class="gallery-card"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="Smart Classrooms" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Smart+Classrooms'"><div class="gallery-caption">Smart Classrooms</div></div>
-          <div class="gallery-card"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="Smart Library" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Smart+Library'"><div class="gallery-caption">Smart Library</div></div>
-          <div class="gallery-card"><img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80" alt="Hostel and Mess Facility" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Hostel+%26+Mess'"><div class="gallery-caption">Hostel &amp; Mess Facility</div></div>
-          <div class="gallery-card"><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=80" alt="Sports and Activities" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Sports+%26+Activities'"><div class="gallery-caption">Sports &amp; Activities</div></div>
-          <div class="gallery-card"><img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=80" alt="Cultural Events" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Cultural+Events'"><div class="gallery-caption">Cultural Events</div></div>
+          <!-- 1. College_Front.png -->
+          <div class="gallery-card" data-lightbox="College_Front.png" data-lb-title="Main Campus Building Front View" data-lb-desc="File: College_Front.png &bull; Patna College of Higher Education Main Building">
+            <img src="College_Front.png" alt="Main Campus Building Front View — College_Front.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=College_Front.png'">
+            <div class="gallery-caption">
+              <div><strong>Main Campus Building Front View</strong><small>College_Front.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 2. Lab.png -->
+          <div class="gallery-card" data-lightbox="Lab.png" data-lb-title="High-Tech Computer Lab" data-lb-desc="File: Lab.png &bull; Computer Systems & Programming Lab at PCHE">
+            <img src="Lab.png" alt="High-Tech Computer Lab — Lab.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Lab.png'">
+            <div class="gallery-caption">
+              <div><strong>High-Tech Computer Lab</strong><small>Lab.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 3. Principle_Chairmen_Office.png -->
+          <div class="gallery-card" data-lightbox="Principle_Chairmen_Office.png" data-lb-title="Principal & Chairman Office" data-lb-desc="File: Principle_Chairmen_Office.png &bull; Executive & Academic Leadership Office">
+            <img src="Principle_Chairmen_Office.png" alt="Principal and Chairman Office — Principle_Chairmen_Office.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Principle_Chairmen_Office.png'">
+            <div class="gallery-caption">
+              <div><strong>Principal &amp; Chairman Office</strong><small>Principle_Chairmen_Office.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 4. Reception.png -->
+          <div class="gallery-card" data-lightbox="Reception.png" data-lb-title="Admission & Reception Desk" data-lb-desc="File: Reception.png &bull; Front Desk, Admissions & BSCC Counseling">
+            <img src="Reception.png" alt="Admission and Reception Desk — Reception.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Reception.png'">
+            <div class="gallery-caption">
+              <div><strong>Admission &amp; Reception Desk</strong><small>Reception.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 5. Seminar_hall.png -->
+          <div class="gallery-card" data-lightbox="Seminar_hall.png" data-lb-title="Seminar & Conference Hall" data-lb-desc="File: Seminar_hall.png &bull; Seminars, Workshops & Guest Lectures">
+            <img src="Seminar_hall.png" alt="Seminar and Conference Hall — Seminar_hall.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Seminar_hall.png'">
+            <div class="gallery-caption">
+              <div><strong>Seminar &amp; Conference Hall</strong><small>Seminar_hall.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 6. Smart_Library.png -->
+          <div class="gallery-card" data-lightbox="Smart_Library.png" data-lb-title="Smart Library & Reading Room" data-lb-desc="File: Smart_Library.png &bull; Digital Kiosk, Reference Books & Study Hall">
+            <img src="Smart_Library.png" alt="Smart Library and Reading Room — Smart_Library.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Smart_Library.png'">
+            <div class="gallery-caption">
+              <div><strong>Smart Library &amp; Reading Room</strong><small>Smart_Library.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 7. Administritive_placementCell.png -->
+          <div class="gallery-card" data-lightbox="Administritive_placementCell.png" data-lb-title="Administrative & Placement Cell" data-lb-desc="File: Administritive_placementCell.png &bull; Administration & Campus Placement Wing">
+            <img src="Administritive_placementCell.png" alt="Administrative and Placement Cell — Administritive_placementCell.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Administritive_placementCell.png'">
+            <div class="gallery-caption">
+              <div><strong>Administrative &amp; Placement Cell</strong><small>Administritive_placementCell.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 8. Classroom.png -->
+          <div class="gallery-card" data-lightbox="Classroom.png" data-lb-title="Smart Interactive Classroom" data-lb-desc="File: Classroom.png &bull; Smart Interactive Board & Teaching Hall">
+            <img src="Classroom.png" alt="Smart Interactive Classroom — Classroom.png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Classroom.png'">
+            <div class="gallery-caption">
+              <div><strong>Smart Interactive Classroom</strong><small>Classroom.png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
+
+          <!-- 9. Lab (1).png -->
+          <div class="gallery-card" data-lightbox="Lab (1).png" data-lb-title="Computer Lab & Practical Wing" data-lb-desc="File: Lab (1).png &bull; Additional Practical Computing & Lab Wing">
+            <img src="Lab (1).png" alt="Additional Computer Lab and Practical Wing — Lab (1).png" loading="lazy" onerror="this.src='https://placehold.co/800x500/102b50/f0cb7a?text=Lab+(1).png'">
+            <div class="gallery-caption">
+              <div><strong>Computer Lab &amp; Practical Wing</strong><small>Lab (1).png</small></div>
+              <span class="gallery-zoom-tag">View Full &#8599;</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ===== ADMISSIONS & ENQUIRY FORM ===== -->
     <section class="admission" id="admissions">
+      <img
+        src="College_Front.png"
+        alt=""
+        aria-hidden="true"
+        class="admission-bg-photo"
+        onerror="this.style.display='none'"
+      >
       <div class="container admission-grid">
         <div>
           <span class="section-kicker">ADMISSIONS OPEN</span>
@@ -3925,6 +4087,23 @@
             <div>&#10003; AKU (Patna) Affiliated</div>
             <div>&#10003; Bihar Student Credit Card Support</div>
             <div>&#10003; 100% Campus Placement Assistance</div>
+          </div>
+
+          <div
+            class="admission-preview-card"
+            data-lightbox="Reception.png"
+            data-lb-title="Admission & Reception Desk (Reception.png)"
+            data-lb-desc="Visit PCHE Reception & Admission Desk near Bhootnath Metro Station, Patna-800030"
+          >
+            <img
+              src="Reception.png"
+              alt="Admission & Reception Desk at PCHE"
+              onerror="this.src='https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80'"
+            >
+            <div>
+              <strong>Admission &amp; Reception Desk (`Reception.png`)</strong>
+              <span>Open Monday&ndash;Saturday for BCA, BBA &amp; Bihar Student Credit Card counseling. Click to enlarge.</span>
+            </div>
           </div>
         </div>
 
@@ -3997,6 +4176,7 @@
         <a href="#leadership">Principal-cum-MD</a>
         <a href="#handbook">Student Handbook 2025-26</a>
         <a href="#facilities">Campus Facilities</a>
+        <a href="#gallery">Campus Gallery (9 Photos)</a>
         <a href="#documents">Documents Required</a>
       </div>
 
@@ -4029,6 +4209,23 @@
       </div>
     </div>
   </footer>
+
+  <!-- ===== CAMPUS PHOTO LIGHTBOX MODAL ===== -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-box">
+      <button class="lightbox-close" id="closeLightboxBtn" aria-label="Close photo preview">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="">
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h4 id="lightboxTitle">Campus Photograph</h4>
+          <p id="lightboxDesc">Patna College of Higher Education, Patna</p>
+        </div>
+        <a href="#admissions" class="btn" id="lightboxEnquireBtn" style="padding:9px 16px;font-size:12px;">Enquire About Campus &#8599;</a>
+      </div>
+    </div>
+  </div>
 
   <!-- ===== INTERACTIVE SHORT VIDEO REEL MODAL ===== -->
   <div class="reel-modal" id="reelModal" role="dialog" aria-modal="true" aria-labelledby="reelModalTitle">
@@ -4119,6 +4316,51 @@
         }
         restartSlider();
       }
+
+      // ===== CAMPUS PHOTO LIGHTBOX VIEWER =====
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxTitle = document.getElementById('lightboxTitle');
+      const lightboxDesc = document.getElementById('lightboxDesc');
+      const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+      const lightboxEnquireBtn = document.getElementById('lightboxEnquireBtn');
+
+      function openLightbox(src, title, desc) {
+        if (!lightboxModal || !lightboxImg) return;
+        lightboxImg.src = src;
+        lightboxImg.alt = title || 'PCHE Campus Photograph';
+        if (lightboxTitle) lightboxTitle.textContent = title || 'Campus Photograph';
+        if (lightboxDesc) lightboxDesc.textContent = desc || 'Patna College of Higher Education, Patna';
+        lightboxModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        if (!lightboxModal) return;
+        lightboxModal.classList.remove('open');
+        document.body.style.overflow = '';
+        if (lightboxImg) lightboxImg.removeAttribute('src');
+      }
+
+      document.querySelectorAll('[data-lightbox]').forEach(el => {
+        el.addEventListener('click', e => {
+          // Avoid opening lightbox if user clicked an inner link inside a clickable card
+          if (e.target.closest('a')) return;
+          const src = el.getAttribute('data-lightbox');
+          const title = el.getAttribute('data-lb-title');
+          const desc = el.getAttribute('data-lb-desc');
+          if (src) openLightbox(src, title, desc);
+        });
+      });
+
+      closeLightboxBtn?.addEventListener('click', closeLightbox);
+      lightboxEnquireBtn?.addEventListener('click', closeLightbox);
+      lightboxModal?.addEventListener('click', e => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && lightboxModal?.classList.contains('open')) closeLightbox();
+      });
 
       // ===== CREDENTIAL TABS =====
       const tabBtns = document.querySelectorAll('.cred-tab-btn');
@@ -4296,75 +4538,55 @@
               { code: 'BBA 601', name: 'Services Marketing', syllabus: ['Service Sector Economy, Extended 7Ps, Service Marketing Triangle & Quality Gaps Model', 'Servicescape, Customer Expectation/Perception, Relationship Marketing & Service Recovery', 'Managing Demand & Capacity, Pricing & Services Communication Mix'], cos: ['Design customer-centric service delivery, positioning, and service recovery strategies.'] },
               { code: 'BBA 602', name: 'International Finance', syllabus: ['International Monetary System, FOREX Market & Exchange Rate Determination', 'Currency & Interest Rate Risk, Eurocurrency, Swaps & International Project Finance', 'Country Risk Analysis, International Cash & Portfolio Management'], cos: ['Analyze FOREX markets, currency hedging, international project finance, and country risk.'] },
               { code: 'BBA 603', name: 'Risk Management', syllabus: ['Market Risk Measurement & Value at Risk (VaR)', 'Credit Risk, Corporate Bonds, Ratings & Credit Derivatives (CDS/CDO)', 'Operational Risk, SVA, Investment Risk & Hedge Fund Strategies'], cos: ['Measure and mitigate market, credit, operational, and investment risks using VaR and derivatives.'] },
-              { code: 'BBA 604', name: 'Business Law & Industrial Relations', syllabus: ['Indian Contract Act, Sale of Goods Act 1930 & Negotiable Instruments Act', 'Industrial Relations, Trade Unions, Workers Participation & Collective Bargaining', 'Industrial Disputes Settlement (Conciliation, Arbitration) & Grievance Procedures'], cos: ['Apply Indian business laws and maintain healthy industrial relations and dispute resolution.'] },
-              { code: 'BBA 605', name: 'Management Thesis', syllabus: ['2 Weeks Services Industry / Research Project, Data Collection, Detailed Thesis & Viva-Voce'], cos: ['Conduct independent management research, prepare a formal thesis, and defend findings.'] }
+              { code: 'BBA 604', name: 'Business Law & Industrial Relations', syllabus: ['Indian Contract Act, Sale of Goods Act 1930, Partnership Act & Negotiable Instruments', 'Companies Act, Consumer Protection, IPR, Industrial Disputes, Trade Unions & Factories Act'], cos: ['Apply commercial and corporate laws and manage industrial relations and labor compliance.'] },
+              { code: 'BBA 605', name: 'Project & Viva', syllabus: ['Independent Research / Capstone Management Project, Data Analysis, Report & Viva-Voce'], cos: ['Execute an independent management study, defend findings, and present executive recommendations.'] }
             ]
           }
         }
       };
 
-      // ===== SEPARATE SYLLABUS SECTION CONTROLLER =====
-      let sylProg = 'bca';
-      let sylSem = 1;
-      const syllabusContainer = document.getElementById('syllabusContent');
-      const sylProgBtns = document.querySelectorAll('[data-syl-prog]');
+      // ===== SYLLABUS VIEWER RENDERING =====
+      let currentSylProg = 'bca';
+      let currentSylSem = 1;
+      const syllabusContentEl = document.getElementById('syllabusContent');
 
       function renderSyllabus() {
-        if (!syllabusContainer) return;
-        const p = academicsData[sylProg];
-        const semSubjects = p.semesters[sylSem] || [];
-        syllabusContainer.innerHTML = `
-          <h4 class="acad-pane-title">${p.title} &mdash; Semester ${sylSem} Syllabus</h4>
-          <p class="acad-pane-sub">${p.institution} &bull; Affiliated to Aryabhatta Knowledge University (AKU), Patna. Select a semester to view detailed subjects &amp; units:</p>
-          <div class="sem-bar" role="tablist">
-            ${[1, 2, 3, 4, 5, 6].map(s => `
-              <button type="button" class="sem-btn ${s === sylSem ? 'active' : ''}" data-syl-sem="${s}">Semester ${s}</button>
-            `).join('')}
-          </div>
-          <div class="subject-grid">
-            ${semSubjects.map(sub => `
-              <div class="subject-card">
-                <span class="subject-code">${sub.code}</span>
-                <h5>${sub.name}</h5>
-                <ul>
-                  ${sub.syllabus.map(line => `<li>${line}</li>`).join('')}
-                </ul>
-              </div>
-            `).join('')}
-          </div>
+        if (!syllabusContentEl) return;
+        const progData = academicsData[currentSylProg];
+        const subjects = progData.semesters[currentSylSem] || [];
+        const semButtonsHtml = [1, 2, 3, 4, 5, 6].map(s =>
+          `<button type="button" class="sem-btn ${s === currentSylSem ? 'active' : ''}" data-syl-sem="${s}">Semester ${s}</button>`
+        ).join('');
+        const cardsHtml = subjects.map(sub => `
+          <article class="subject-card">
+            <span class="subject-code">${sub.code}</span>
+            <h5>${sub.name}</h5>
+            <ul>${sub.syllabus.map(item => `<li>${item}</li>`).join('')}</ul>
+          </article>
+        `).join('');
+        syllabusContentEl.innerHTML = `
+          <h4 class="acad-pane-title">${progData.title} &mdash; Semester ${currentSylSem} Syllabus</h4>
+          <p class="acad-pane-sub">${progData.institution} &bull; Select any semester (I to VI) below to view course codes, paper titles, and syllabus units.</p>
+          <div class="sem-bar" role="tablist" aria-label="Select Semester">${semButtonsHtml}</div>
+          <div class="subject-grid">${cardsHtml}</div>
         `;
-        syllabusContainer.querySelectorAll('[data-syl-sem]').forEach(btn => {
+        syllabusContentEl.querySelectorAll('[data-syl-sem]').forEach(btn => {
           btn.addEventListener('click', () => {
-            sylSem = parseInt(btn.getAttribute('data-syl-sem'), 10);
+            currentSylSem = parseInt(btn.getAttribute('data-syl-sem'), 10);
             renderSyllabus();
           });
         });
       }
 
-      sylProgBtns.forEach(btn => {
+      document.querySelectorAll('[data-syl-prog]').forEach(btn => {
         btn.addEventListener('click', () => {
-          sylProg = btn.getAttribute('data-syl-prog');
-          sylProgBtns.forEach(b => {
-            const active = b === btn;
+          currentSylProg = btn.getAttribute('data-syl-prog');
+          document.querySelectorAll('[data-syl-prog]').forEach(b => {
+            const active = b.getAttribute('data-syl-prog') === currentSylProg;
             b.classList.toggle('active', active);
             b.setAttribute('aria-selected', active ? 'true' : 'false');
           });
           renderSyllabus();
-        });
-      });
-
-      document.querySelectorAll('[data-open-syl]').forEach(link => {
-        link.addEventListener('click', () => {
-          const target = link.getAttribute('data-open-syl');
-          if (target && academicsData[target]) {
-            sylProg = target;
-            sylProgBtns.forEach(b => {
-              const active = b.getAttribute('data-syl-prog') === target;
-              b.classList.toggle('active', active);
-              b.setAttribute('aria-selected', active ? 'true' : 'false');
-            });
-            renderSyllabus();
-          }
         });
       });
 
@@ -4374,168 +4596,132 @@
         window.print();
       });
 
-      renderSyllabus();
+      // ===== OUTCOMES (POs, PSOs & COs) VIEWER RENDERING =====
+      let currentOutProg = 'bca';
+      let currentOutTab = 'pos';
+      const outcomesContentEl = document.getElementById('outcomesContent');
 
-      // ===== SEPARATE POs / PSOs / COs SECTION CONTROLLER (OFFICIAL ATTACHED FORMAT) =====
-      let outProg = 'bca';
-      let outTab = 'pos';
-      let outSem = 1;
-      const outcomesContainer = document.getElementById('outcomesContent');
-      const outProgBtns = document.querySelectorAll('[data-out-prog]');
-      const outTabBtns = document.querySelectorAll('[data-out-tab]');
-
-      function getPcheLetterhead() {
-        return `
+      function renderOutcomes() {
+        if (!outcomesContentEl) return;
+        const progData = academicsData[currentOutProg];
+        const isBCA = currentOutProg === 'bca';
+        const letterheadHtml = `
           <div class="doc-letterhead">
             <svg class="doc-letterhead-logo" aria-label="PCHE Crest"><use href="#pche-crest"></use></svg>
             <div class="doc-letterhead-text">
-              <h4>Patna College of Higher Education</h4>
-              <div class="doc-letterhead-accred">Approved by AICTE (New Delhi) &bull; Affiliated to Aryabhatta Knowledge University (AKU), Patna</div>
-              <div class="doc-letterhead-sub">Nandlal Chhapra, Kachuara Road, Near Bhootnath Metro Station, Patna - 800030, Bihar</div>
+              <h4>PATNA COLLEGE OF HIGHER EDUCATION</h4>
+              <div class="doc-letterhead-accred">Approved by AICTE (New Delhi) &bull; Affiliated by AKU (Patna)</div>
+              <div class="doc-letterhead-sub">Nandlal Chhapra, Kachuara Road, Near Bhootnath Metro Station, Patna-800030</div>
             </div>
           </div>
         `;
-      }
 
-      const bcaPsoIcons = [
-        { ico: '&#127760;', lbl: 'Web Design' },
-        { ico: '&#128187;', lbl: 'Software' },
-        { ico: '&#9881;', lbl: 'Open Source' },
-        { ico: '&#128269;', lbl: 'Research' },
-        { ico: '&#128161;', lbl: 'Innovate' }
-      ];
-
-      function renderOutcomes() {
-        if (!outcomesContainer) return;
-        const p = academicsData[outProg];
-        const isBCA = outProg === 'bca';
-        const progShort = isBCA ? 'BCA' : 'BBA';
-        const fullProgUpper = isBCA ? 'BACHELOR OF COMPUTER APPLICATION' : 'BACHELOR OF BUSINESS ADMINISTRATION';
-
-        if (outTab === 'pos') {
-          outcomesContainer.innerHTML = `
+        if (currentOutTab === 'pos') {
+          const titleHtml = isBCA
+            ? `<span class="t-bca-1">BCA </span><span class="t-bca-2">PROGRAMME OUTCOMES</span>`
+            : `<span class="t-bba-1">BBA </span><span class="t-bba-2">PROGRAMME OUTCOMES</span>`;
+          const ribbonClass = isBCA ? 'bca-ribbon' : 'bba-ribbon';
+          const introText = isBCA
+            ? 'BCA Graduates from Patna College of Higher Education will be able to:'
+            : 'Upon completion of the Bachelor of Business Administration (BBA) programme at Patna College of Higher Education, graduates will be able to:';
+          outcomesContentEl.innerHTML = `
             <div class="doc-poster">
-              ${getPcheLetterhead()}
-              <div class="doc-big-title">
-                <span class="${isBCA ? 't-bca-1' : 't-bba-1'}">POs</span>
-                <span class="${isBCA ? 't-bca-2' : 't-bba-2'}">${progShort}</span>
-              </div>
-              <span class="doc-ribbon po-ribbon">PROGRAMME OUTCOME OF ${fullProgUpper}</span>
-              <p class="doc-intro-line">Upon completion of the ${progShort} programme:</p>
-              <ol class="po-numbered-list">
-                ${p.pos.map(txt => `<li>${txt}</li>`).join('')}
-              </ol>
+              ${letterheadHtml}
+              <h4 class="doc-big-title">${titleHtml}</h4>
+              <div class="doc-ribbon ${ribbonClass}">${progData.institution}</div>
+              <p class="doc-intro-line">${introText}</p>
+              <ol class="po-numbered-list">${progData.pos.map(po => `<li>${po}</li>`).join('')}</ol>
             </div>
           `;
-        } else if (outTab === 'psos') {
+        } else if (currentOutTab === 'psos') {
           if (isBCA) {
-            outcomesContainer.innerHTML = `
+            const icons = [
+              { ico: '&#128187;', lbl: 'Software & Dev' },
+              { ico: '&#9881;&#65039;', lbl: 'Solutions' },
+              { ico: '&#128295;', lbl: 'Engineering' },
+              { ico: '&#127891;', lbl: 'Higher Studies' },
+              { ico: '&#127775;', lbl: 'Innovation' }
+            ];
+            const rowsHtml = progData.psos.map((pso, idx) => {
+              const ic = icons[idx % icons.length];
+              return `
+                <div class="pso-bca-row">
+                  <div class="pso-bca-circle"><span class="ico">${ic.ico}</span><span class="lbl">${ic.lbl}</span></div>
+                  <div class="pso-bca-code">${pso.label}</div>
+                  <p class="pso-bca-text">${pso.text}</p>
+                </div>
+              `;
+            }).join('');
+            outcomesContentEl.innerHTML = `
               <div class="doc-poster">
-                ${getPcheLetterhead()}
-                <div class="doc-big-title">
-                  <span class="t-bca-1">PSOs</span> <span class="t-bca-2">BCA</span>
-                </div>
-                <span class="doc-ribbon bca-ribbon">PROGRAMME SPECIFIC OUTCOMES OF BACHELOR OF COMPUTER APPLICATION</span>
-                <div class="pso-bca-rows">
-                  ${p.psos.map((item, idx) => `
-                    <div class="pso-bca-row">
-                      <div class="pso-bca-circle">
-                        <span class="ico">${bcaPsoIcons[idx]?.ico || '&#127891;'}</span>
-                        <span class="lbl">${bcaPsoIcons[idx]?.lbl || 'Skill'}</span>
-                      </div>
-                      <div class="pso-bca-code">${item.label}:</div>
-                      <p class="pso-bca-text">${item.text}</p>
-                    </div>
-                  `).join('')}
-                </div>
+                ${letterheadHtml}
+                <h4 class="doc-big-title"><span class="t-bca-1">BCA </span><span class="t-bca-2">PROGRAMME SPECIFIC OUTCOMES</span></h4>
+                <div class="doc-ribbon bca-ribbon">${progData.institution}</div>
+                <p class="doc-intro-line">On completion of BCA Programme at Patna College of Higher Education, the students will be able to:</p>
+                <div class="pso-bca-rows">${rowsHtml}</div>
               </div>
             `;
           } else {
-            outcomesContainer.innerHTML = `
+            const bbaIcons = ['&#128161;', '&#129504;', '&#128188;', '&#128202;', '&#128221;', '&#9878;&#65039;', '&#128640;', '&#129309;', '&#127919;', '&#128737;&#65039;'];
+            const iconsHtml = bbaIcons.map(em => `<div class="pso-icon-badge">${em}</div>`).join('');
+            outcomesContentEl.innerHTML = `
               <div class="doc-poster">
-                ${getPcheLetterhead()}
-                <div class="doc-big-title">
-                  <span class="t-bba-1">PSOs</span> <span class="t-bba-2">BBA</span>
-                </div>
-                <span class="doc-ribbon bba-ribbon">PROGRAMME SPECIFIC OUTCOMES OF BACHELOR OF BUSINESS ADMINISTRATION</span>
+                ${letterheadHtml}
+                <h4 class="doc-big-title"><span class="t-bba-1">BBA </span><span class="t-bba-2">PROGRAMME SPECIFIC OUTCOMES</span></h4>
+                <div class="doc-ribbon bba-ribbon">${progData.institution}</div>
+                <p class="doc-intro-line">On completion of BBA Programme at Patna College of Higher Education, the students will be able to:</p>
                 <div class="pso-bba-layout">
-                  <div class="pso-bba-icons" aria-hidden="true">
-                    <div class="pso-icon-badge" title="Knowledge & Comprehension">&#129504;</div>
-                    <div class="pso-icon-badge" title="Application & Analysis">&#128214;</div>
-                    <div class="pso-icon-badge" title="Synthesis & Evaluation">&#127775;</div>
-                    <div class="pso-icon-badge" title="Creation & Strategic Thinking">&#128200;</div>
-                    <div class="pso-icon-badge" title="Leadership & Ethics">&#127942;</div>
-                  </div>
-                  <ol class="pso-bba-list">
-                    ${p.psos.map(item => {
-                      const tagMatch = item.label.match(/\(([^)]+)\)/);
-                      const tagHtml = tagMatch ? ` <strong>(${tagMatch[1]})</strong>` : '';
-                      return `<li>${item.text}${tagHtml}</li>`;
-                    }).join('')}
-                  </ol>
+                  <div class="pso-bba-icons">${iconsHtml}</div>
+                  <ol class="pso-bba-list">${progData.psos.map(pso => `<li><strong>${pso.label}:</strong> ${pso.text}</li>`).join('')}</ol>
                 </div>
               </div>
             `;
           }
-        } else if (outTab === 'cos') {
-          const semSubjects = p.semesters[outSem] || [];
-          const yearLabel = outSem <= 2 ? '1st Year' : (outSem <= 4 ? '2nd Year' : '3rd Year');
-          outcomesContainer.innerHTML = `
+        } else {
+          const titleHtml = isBCA
+            ? `<span class="t-bca-1">BCA </span><span class="t-bca-2">COURSE OUTCOMES</span>`
+            : `<span class="t-bba-1">BBA </span><span class="t-bba-2">COURSE OUTCOMES</span>`;
+          const ribbonClass = isBCA ? 'bca-ribbon' : 'bba-ribbon';
+          const leadText = isBCA
+            ? 'After completing this course, the students will be able to:'
+            : 'After completing this course, students will be able to:';
+          let rowsHtml = '';
+          [1, 2, 3, 4, 5, 6].forEach(semNum => {
+            (progData.semesters[semNum] || []).forEach(sub => {
+              rowsHtml += `
+                <tr>
+                  <td><strong>Semester ${semNum}</strong></td>
+                  <td><strong>${sub.code}</strong></td>
+                  <td><strong>${sub.name}</strong></td>
+                  <td>
+                    <p class="co-lead">${leadText}</p>
+                    <ul class="co-bullets">${sub.cos.map(co => `<li>${co}</li>`).join('')}</ul>
+                  </td>
+                </tr>
+              `;
+            });
+          });
+          outcomesContentEl.innerHTML = `
             <div class="doc-poster">
-              ${getPcheLetterhead()}
-              <div class="doc-big-title" style="font-size:clamp(24px,3.2vw,34px);">
-                <span class="${isBCA ? 't-bca-1' : 't-bba-1'}">Course Outcomes</span>
-                <span class="${isBCA ? 't-bca-2' : 't-bba-2'}">${progShort}</span>
-              </div>
-              <span class="doc-ribbon ${isBCA ? 'bca-ribbon' : 'bba-ribbon'}">${yearLabel} &bull; SEMESTER ${outSem} &mdash; ${fullProgUpper}</span>
-              <div class="sem-bar" role="tablist" style="justify-content:center;">
-                ${[1, 2, 3, 4, 5, 6].map(s => `
-                  <button type="button" class="sem-btn ${s === outSem ? 'active' : ''}" data-out-sem="${s}">Semester ${s}</button>
-                `).join('')}
-              </div>
+              ${letterheadHtml}
+              <h4 class="doc-big-title">${titleHtml}</h4>
+              <div class="doc-ribbon ${ribbonClass}">${progData.institution} &bull; Semesters I to VI</div>
               <div class="co-table-wrap">
                 <table class="co-official-table">
-                  <thead>
-                    <tr>
-                      <th style="width:12%;">Name of the Program</th>
-                      <th style="width:15%;">Course Code</th>
-                      <th style="width:23%;">Name of the Course</th>
-                      <th style="width:50%;">Course Outcomes</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    ${semSubjects.map(sub => `
-                      <tr>
-                        <td><strong>${progShort}</strong></td>
-                        <td><strong>${sub.code}</strong></td>
-                        <td><strong>${sub.name}</strong></td>
-                        <td>
-                          <p class="co-lead">After completion of this course, the students will be able to:</p>
-                          <ul class="co-bullets">
-                            ${sub.cos.map(co => `<li>${co}</li>`).join('')}
-                          </ul>
-                        </td>
-                      </tr>
-                    `).join('')}
-                  </tbody>
+                  <thead><tr><th style="width:11%;">Semester</th><th style="width:14%;">Course Code</th><th style="width:23%;">Course Name</th><th style="width:52%;">Course Outcomes (COs)</th></tr></thead>
+                  <tbody>${rowsHtml}</tbody>
                 </table>
               </div>
             </div>
           `;
-          outcomesContainer.querySelectorAll('[data-out-sem]').forEach(btn => {
-            btn.addEventListener('click', () => {
-              outSem = parseInt(btn.getAttribute('data-out-sem'), 10);
-              renderOutcomes();
-            });
-          });
         }
       }
 
-      outProgBtns.forEach(btn => {
+      document.querySelectorAll('[data-out-prog]').forEach(btn => {
         btn.addEventListener('click', () => {
-          outProg = btn.getAttribute('data-out-prog');
-          outProgBtns.forEach(b => {
-            const active = b === btn;
+          currentOutProg = btn.getAttribute('data-out-prog');
+          document.querySelectorAll('[data-out-prog]').forEach(b => {
+            const active = b.getAttribute('data-out-prog') === currentOutProg;
             b.classList.toggle('active', active);
             b.setAttribute('aria-selected', active ? 'true' : 'false');
           });
@@ -4543,26 +4729,11 @@
         });
       });
 
-      outTabBtns.forEach(btn => {
+      document.querySelectorAll('[data-out-tab]').forEach(btn => {
         btn.addEventListener('click', () => {
-          outTab = btn.getAttribute('data-out-tab');
-          outTabBtns.forEach(b => b.classList.toggle('active', b === btn));
+          currentOutTab = btn.getAttribute('data-out-tab');
+          document.querySelectorAll('[data-out-tab]').forEach(b => b.classList.toggle('active', b.getAttribute('data-out-tab') === currentOutTab));
           renderOutcomes();
-        });
-      });
-
-      document.querySelectorAll('[data-open-out]').forEach(link => {
-        link.addEventListener('click', () => {
-          const target = link.getAttribute('data-open-out');
-          if (target && academicsData[target]) {
-            outProg = target;
-            outProgBtns.forEach(b => {
-              const active = b.getAttribute('data-out-prog') === target;
-              b.classList.toggle('active', active);
-              b.setAttribute('aria-selected', active ? 'true' : 'false');
-            });
-            renderOutcomes();
-          }
         });
       });
 
@@ -4572,423 +4743,264 @@
         window.print();
       });
 
-      renderOutcomes();
-
-      // ===== SEPARATE ACADEMIC CALENDAR 2025-2026 CONTROLLER =====
-      const academicCalendarData = {
-        odd: [
-          { month: 'July 2025', dates: '01 Jul &ndash; 15 Jul 2025', activity: 'Semester Registration, Document Verification &amp; BSCC Counseling Desk', type: 'academic', label: 'Registration' },
-          { month: 'July 2025', dates: '16 Jul 2025', activity: 'Commencement of Odd Semester Classes (Sem III &amp; Sem V) &mdash; BCA &amp; BBA', type: 'academic', label: 'Classes' },
-          { month: 'July 2025', dates: '28 Jul &ndash; 31 Jul 2025', activity: 'Fresher Induction, Orientation Programme &amp; Bridge Classes (Sem I)', type: 'event', label: 'Orientation' },
-          { month: 'August 2025', dates: '01 Aug 2025', activity: 'Commencement of Regular Classes for Semester I &amp; Mentor Allocation', type: 'academic', label: 'Classes' },
-          { month: 'August 2025', dates: '15 Aug 2025', activity: 'Independence Day Flag Hoisting &amp; Cultural Celebration', type: 'holiday', label: 'National Event' },
-          { month: 'August 2025', dates: '25 Aug &ndash; 30 Aug 2025', activity: 'Add-On Certification Batches Launch (Full Stack, AI/ML, Cyber Security, Tally)', type: 'event', label: 'Skill Lab' },
-          { month: 'September 2025', dates: '05 Sep 2025', activity: 'Teachers\' Day Celebration &amp; Mentoring Review Session', type: 'event', label: 'Campus Event' },
-          { month: 'September 2025', dates: '15 Sep &ndash; 20 Sep 2025', activity: 'First Continuous Internal Assessment (CIA-1 / Model Test 1)', type: 'exam', label: 'CIA-1' },
-          { month: 'September 2025', dates: '30 Sep 2025', activity: 'Monthly Attendance Compilation &amp; Defaulter Notification', type: 'academic', label: 'Attendance' },
-          { month: 'October 2025', dates: '01 Oct &ndash; 04 Oct 2025', activity: 'Durga Puja / Dussehra Vacation &amp; Gandhi Jayanti', type: 'holiday', label: 'Holiday' },
-          { month: 'October 2025', dates: '13 Oct &ndash; 18 Oct 2025', activity: 'Industrial Visit, National Tech Seminar &amp; Coding Hackathon', type: 'event', label: 'Industry Exposure' },
-          { month: 'October 2025', dates: '20 Oct &ndash; 29 Oct 2025', activity: 'Diwali, Govardhan Puja, Bhai Dooj &amp; Chhath Puja Break', type: 'holiday', label: 'Festival Break' },
-          { month: 'November 2025', dates: '10 Nov &ndash; 15 Nov 2025', activity: 'Second Continuous Internal Assessment (CIA-2 / Model Test 2)', type: 'exam', label: 'CIA-2' },
-          { month: 'November 2025', dates: '20 Nov &ndash; 26 Nov 2025', activity: 'Class Presentations, Viva, Assignment Submission &amp; Student Feedback', type: 'academic', label: 'Evaluation' },
-          { month: 'November 2025', dates: '29 Nov 2025', activity: 'Last Teaching Day of Odd Semester (~90 Working Days Completed)', type: 'academic', label: 'Closure' },
-          { month: 'December 2025', dates: '02 Dec &ndash; 20 Dec 2025', activity: 'Odd Semester Practical Labs &amp; AKU End-Semester Theory Examinations', type: 'exam', label: 'University Exam' },
-          { month: 'December 2025', dates: '24 Dec &ndash; 31 Dec 2025', activity: 'Christmas Celebration &amp; Winter Vacation', type: 'holiday', label: 'Winter Break' }
-        ],
-        even: [
-          { month: 'January 2026', dates: '02 Jan &ndash; 05 Jan 2026', activity: 'Even Semester Registration (Sem II, IV &amp; VI) &amp; Timetable Distribution', type: 'academic', label: 'Registration' },
-          { month: 'January 2026', dates: '06 Jan 2026', activity: 'Commencement of Even Semester Classes &amp; Course Outline Briefing', type: 'academic', label: 'Classes' },
-          { month: 'January 2026', dates: '26 Jan 2026', activity: 'Republic Day Celebration &amp; NSS Social Outreach Drive', type: 'holiday', label: 'National Event' },
-          { month: 'February 2026', dates: '06 Feb &ndash; 08 Feb 2026', activity: 'Annual Sports Meet (Aagaz) &amp; Inter-Department Tournaments', type: 'event', label: 'Sports' },
-          { month: 'February 2026', dates: '16 Feb &ndash; 21 Feb 2026', activity: 'First Continuous Internal Assessment (CIA-1 / Model Test 1)', type: 'exam', label: 'CIA-1' },
-          { month: 'February 2026', dates: '28 Feb 2026', activity: 'Monthly Attendance Review &amp; Parent-Teacher Interaction Meet (PTM)', type: 'event', label: 'PTM' },
-          { month: 'March 2026', dates: '03 Mar &ndash; 06 Mar 2026', activity: 'Holi Festival Holidays', type: 'holiday', label: 'Holiday' },
-          { month: 'March 2026', dates: '22 Mar 2026', activity: 'Bihar Diwas Cultural Programme &amp; Debate Competition', type: 'event', label: 'Cultural' },
-          { month: 'March 2026', dates: '26 Mar &ndash; 28 Mar 2026', activity: 'Annual Day &amp; Tech-Management Fest (Project &amp; Robotics Expo)', type: 'event', label: 'Annual Fest' },
-          { month: 'April 2026', dates: '06 Apr &ndash; 11 Apr 2026', activity: 'Second Continuous Internal Assessment (CIA-2 / Model Test 2)', type: 'exam', label: 'CIA-2' },
-          { month: 'April 2026', dates: '15 Apr &ndash; 25 Apr 2026', activity: 'Campus Placement Drives, Resume Clinics &amp; Mock Interviews (Final Year)', type: 'event', label: 'Placements' },
-          { month: 'April 2026', dates: '30 Apr 2026', activity: 'Last Teaching Day of Even Semester &amp; Final Attendance Publication', type: 'academic', label: 'Closure' },
-          { month: 'May 2026', dates: '04 May &ndash; 25 May 2026', activity: 'Even Semester Practicals, Project Viva &amp; AKU End-Semester Examinations', type: 'exam', label: 'University Exam' },
-          { month: 'May &ndash; June 2026', dates: '26 May &ndash; 30 Jun 2026', activity: '5-Week Summer Term: Mandatory Industry Internships (OJT), Skill Bootcamps &amp; Summer Break', type: 'academic', label: 'Summer Term' }
-        ],
-        holidays: [
-          { sno: '01', date: '15 August 2025', day: 'Friday', occasion: 'Independence Day (Flag Hoisting on Campus)' },
-          { sno: '02', date: '16 August 2025', day: 'Saturday', occasion: 'Janmashtami' },
-          { sno: '03', date: '02 October 2025', day: 'Thursday', occasion: 'Mahatma Gandhi Jayanti &amp; Vijayadashami' },
-          { sno: '04', date: '29 Sep &ndash; 04 Oct 2025', day: 'Mon &ndash; Sat', occasion: 'Durga Puja / Dussehra Holidays' },
-          { sno: '05', date: '20 Oct &ndash; 29 Oct 2025', day: 'Mon &ndash; Wed', occasion: 'Diwali, Bhai Dooj &amp; Chhath Puja Vacation' },
-          { sno: '06', date: '05 November 2025', day: 'Wednesday', occasion: 'Guru Nanak Jayanti' },
-          { sno: '07', date: '25 Dec &ndash; 31 Dec 2025', day: 'Thu &ndash; Wed', occasion: 'Christmas &amp; Winter Vacation' },
-          { sno: '08', date: '01 January 2026', day: 'Thursday', occasion: 'New Year\'s Day' },
-          { sno: '09', date: '14 January 2026', day: 'Wednesday', occasion: 'Makar Sankranti' },
-          { sno: '10', date: '23 January 2026', day: 'Friday', occasion: 'Basant Panchami / Saraswati Puja' },
-          { sno: '11', date: '26 January 2026', day: 'Monday', occasion: 'Republic Day (Celebration on Campus)' },
-          { sno: '12', date: '15 February 2026', day: 'Sunday', occasion: 'Mahashivratri' },
-          { sno: '13', date: '03 Mar &ndash; 06 Mar 2026', day: 'Tue &ndash; Fri', occasion: 'Holi Holidays' },
-          { sno: '14', date: '20 March 2026', day: 'Friday', occasion: 'Eid-ul-Fitr (Subject to Moon Sighting)' },
-          { sno: '15', date: '22 March 2026', day: 'Sunday', occasion: 'Bihar Diwas' },
-          { sno: '16', date: '27 March 2026', day: 'Friday', occasion: 'Ram Navami' },
-          { sno: '17', date: '03 April 2026', day: 'Friday', occasion: 'Good Friday' },
-          { sno: '18', date: '14 April 2026', day: 'Tuesday', occasion: 'Dr. B. R. Ambedkar Jayanti' },
-          { sno: '19', date: '01 May 2026', day: 'Friday', occasion: 'May Day / Labour Day &amp; Buddha Purnima' }
-        ]
-      };
-
-      let acalTab = 'odd';
-      const acalContainer = document.getElementById('academicCalendarContent');
-      const acalTabBtns = document.querySelectorAll('[data-acal-tab]');
-
-      function renderAcademicCalendar() {
-        if (!acalContainer) return;
-        const highlightsHtml = `
-          <div class="cal-highlights">
-            <div class="cal-highlight-card"><strong>~90 Working Days</strong><span>Per Semester (Odd &amp; Even)</span></div>
-            <div class="cal-highlight-card"><strong>9:00 AM &ndash; 4:00 PM</strong><span>Offline Classes (Mon &ndash; Fri) | Sat till 2 PM</span></div>
-            <div class="cal-highlight-card"><strong>75% Mandatory</strong><span>Minimum Attendance for AKU Exams</span></div>
-            <div class="cal-highlight-card"><strong>5-Week Summer Term</strong><span>Internships, OJT &amp; Add-On Bootcamps</span></div>
-          </div>
-        `;
-
-        if (acalTab === 'holidays') {
-          acalContainer.innerHTML = `
-            <div class="doc-poster">
-              ${getPcheLetterhead()}
-              <div class="doc-big-title" style="font-size:clamp(24px,3.2vw,34px);">
-                <span class="t-bba-1">List of Holidays</span> <span class="t-bba-2">2025&ndash;2026</span>
-              </div>
-              <span class="doc-ribbon po-ribbon">PATNA COLLEGE OF HIGHER EDUCATION, PATNA &bull; BIHAR</span>
-              <div class="co-table-wrap">
-                <table class="co-official-table">
-                  <thead>
-                    <tr>
-                      <th style="width:10%;">S.No.</th>
-                      <th style="width:26%;">Date</th>
-                      <th style="width:18%;">Day</th>
-                      <th style="width:46%;">Holiday / Occasion</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    ${academicCalendarData.holidays.map(h => `
-                      <tr>
-                        <td><strong>${h.sno}</strong></td>
-                        <td><strong>${h.date}</strong></td>
-                        <td>${h.day}</td>
-                        <td>${h.occasion}</td>
-                      </tr>
-                    `).join('')}
-                  </tbody>
-                </table>
-              </div>
-              <p style="font-size:12.5px;color:var(--muted);margin:14px 0 0;">* Note: Dates of festival holidays are subject to change as per Government of Bihar / AKU Patna notifications.</p>
-            </div>
-          `;
-        } else {
-          const isOdd = acalTab === 'odd';
-          const rows = academicCalendarData[acalTab] || [];
-          acalContainer.innerHTML = `
-            ${highlightsHtml}
-            <div class="doc-poster">
-              ${getPcheLetterhead()}
-              <div class="doc-big-title" style="font-size:clamp(24px,3.2vw,34px);">
-                <span class="t-bba-1">Academic Calendar</span> <span class="t-bba-2">2025&ndash;2026</span>
-              </div>
-              <span class="doc-ribbon ${isOdd ? 'po-ribbon' : 'bca-ribbon'}">
-                ${isOdd ? 'ODD SEMESTER (JULY 2025 &ndash; DECEMBER 2025)' : 'EVEN SEMESTER (JANUARY 2026 &ndash; JUNE 2026)'}
-              </span>
-              <div class="co-table-wrap">
-                <table class="co-official-table">
-                  <thead>
-                    <tr>
-                      <th style="width:17%;">Month</th>
-                      <th style="width:23%;">Tentative Dates</th>
-                      <th style="width:45%;">Academic / Co-Curricular Activity</th>
-                      <th style="width:15%;">Category</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    ${rows.map(r => `
-                      <tr>
-                        <td><strong>${r.month}</strong></td>
-                        <td>${r.dates}</td>
-                        <td>${r.activity}</td>
-                        <td><span class="cal-badge ${r.type}">${r.label}</span></td>
-                      </tr>
-                    `).join('')}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          `;
-        }
-      }
-
-      acalTabBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          acalTab = btn.getAttribute('data-acal-tab');
-          acalTabBtns.forEach(b => b.classList.toggle('active', b === btn));
-          renderAcademicCalendar();
+      document.querySelectorAll('[data-open-syl]').forEach(link => {
+        link.addEventListener('click', () => {
+          const prog = link.getAttribute('data-open-syl');
+          if (prog && academicsData[prog]) {
+            currentSylProg = prog;
+            currentSylSem = 1;
+            document.querySelectorAll('[data-syl-prog]').forEach(b => b.classList.toggle('active', b.getAttribute('data-syl-prog') === prog));
+            renderSyllabus();
+          }
         });
       });
 
+      document.querySelectorAll('[data-open-out]').forEach(link => {
+        link.addEventListener('click', () => {
+          const prog = link.getAttribute('data-open-out');
+          if (prog && academicsData[prog]) {
+            currentOutProg = prog;
+            document.querySelectorAll('[data-out-prog]').forEach(b => b.classList.toggle('active', b.getAttribute('data-out-prog') === prog));
+            renderOutcomes();
+          }
+        });
+      });
+
+      renderSyllabus();
+      renderOutcomes();
+
+      // ===== ACADEMIC CALENDAR 2025-2026 =====
+      const academicCalendarData = {
+        odd: {
+          title: 'Odd Semester Academic Calendar (July &ndash; December 2025)',
+          sub: 'Applicable to Semesters I, III &amp; V (BCA &amp; BBA) at Patna College of Higher Education, Patna',
+          highlights: [
+            { strong: '01 Jul 2025', span: 'Admissions &amp; BSCC Desk Open' },
+            { strong: '11 Aug 2025', span: 'Odd Sem Commencement' },
+            { strong: '08&ndash;13 Oct 2025', span: 'CIA-I Mid-Term Tests' },
+            { strong: '01&ndash;15 Dec 2025', span: 'Odd Sem University Exams' }
+          ],
+          rows: [
+            ['01 Jul &ndash; 08 Aug 2025', 'Admission Counseling, Document Verification &amp; BSCC Yojana Assistance', 'Admission Cell', 'academic'],
+            ['09 Aug 2025', 'Fresher Orientation, Induction &amp; Campus Tour', 'Seminar Hall', 'event'],
+            ['11 Aug 2025', 'Commencement of Odd Semester Classes (Sem I, III &amp; V)', 'Smart Classrooms', 'academic'],
+            ['25 Aug &ndash; 05 Sep 2025', 'Add-On Certification Course Batch Registration &amp; Lab Allotment', 'Computer Labs', 'academic'],
+            ['15 Sep 2025', 'Engineer\'s Day / Tech Coding &amp; Presentation Workshop', 'Computer Lab', 'event'],
+            ['08 Oct &ndash; 13 Oct 2025', 'Continuous Internal Assessment &ndash; I (CIA-I) Written &amp; Lab Review', 'Examination Cell', 'exam'],
+            ['20 Oct &ndash; 25 Oct 2025', 'Diwali &amp; Chhath Puja Academic Break (As per Holiday List)', 'Campus Closed', 'holiday'],
+            ['10 Nov &ndash; 15 Nov 2025', 'Continuous Internal Assessment &ndash; II (CIA-II) &amp; Assignment Submission', 'Departments', 'exam'],
+            ['24 Nov &ndash; 29 Nov 2025', 'Pre-University Revision, Practical Viva &amp; Attendance Audit (75% Rule)', 'Labs &amp; Admin', 'academic'],
+            ['01 Dec &ndash; 15 Dec 2025', 'AKU End-Semester Theory &amp; Practical Examinations (Tentative)', 'Exam Centre', 'exam']
+          ]
+        },
+        even: {
+          title: 'Even Semester Academic Calendar (January &ndash; June 2026)',
+          sub: 'Applicable to Semesters II, IV &amp; VI (BCA &amp; BBA) at Patna College of Higher Education, Patna',
+          highlights: [
+            { strong: '05 Jan 2026', span: 'Even Sem Classes Begin' },
+            { strong: '26 Jan 2026', span: 'Republic Day Celebration' },
+            { strong: '04&ndash;09 Mar 2026', span: 'CIA-I Mid-Term Tests' },
+            { strong: '18&ndash;30 May 2026', span: 'Even Sem University Exams' }
+          ],
+          rows: [
+            ['05 Jan 2026', 'Commencement of Even Semester Classes (Sem II, IV &amp; VI)', 'Smart Classrooms', 'academic'],
+            ['26 Jan 2026', 'Republic Day Flag Hoisting &amp; Cultural Programme', 'College Campus', 'event'],
+            ['10 Feb &ndash; 20 Feb 2026', 'Industry Expert Talks, Mini-Project Reviews &amp; Add-On Skill Labs', 'Seminar Hall / Labs', 'event'],
+            ['04 Mar &ndash; 09 Mar 2026', 'Continuous Internal Assessment &ndash; I (CIA-I) for Even Semester', 'Examination Cell', 'exam'],
+            ['23 Mar &ndash; 28 Mar 2026', 'Annual Sports, Hackathon &amp; Management Fest', 'Campus &amp; Seminar Hall', 'event'],
+            ['13 Apr &ndash; 18 Apr 2026', 'Continuous Internal Assessment &ndash; II (CIA-II) &amp; Project Synopsis', 'Departments', 'exam'],
+            ['01 May &ndash; 09 May 2026', 'Final Practical Lab Viva, OJT / Capstone Project Evaluation &amp; Admit Cards', 'Labs &amp; Exam Cell', 'academic'],
+            ['18 May &ndash; 30 May 2026', 'AKU End-Semester Theory &amp; Practical Examinations (Tentative)', 'Exam Centre', 'exam'],
+            ['01 Jun &ndash; 30 Jun 2026', 'Summer Internship, Add-On Certifications &amp; Next Session Preparation', 'Labs / Industry', 'academic']
+          ]
+        },
+        holidays: {
+          title: 'List of Holidays &amp; Observances (2025&ndash;2026)',
+          sub: 'Indicative holiday schedule subject to Government of Bihar / AKU / College notifications',
+          highlights: [
+            { strong: '15 Aug 2025', span: 'Independence Day' },
+            { strong: '02 Oct 2025', span: 'Gandhi Jayanti' },
+            { strong: 'Oct 2025', span: 'Dussehra, Diwali &amp; Chhath' },
+            { strong: '26 Jan 2026', span: 'Republic Day' }
+          ],
+          rows: [
+            ['15 Aug 2025 (Friday)', 'Independence Day (Celebration on Campus)', 'National Holiday'],
+            ['02 Oct 2025 (Thursday)', 'Mahatma Gandhi Jayanti', 'Gazetted Holiday'],
+            ['01 Oct &ndash; 03 Oct 2025', 'Dussehra / Vijayadashami Break', 'Festival Holiday'],
+            ['20 Oct &ndash; 25 Oct 2025', 'Deepawali &amp; Chhath Puja Holidays', 'Major Festival Break'],
+            ['25 Dec 2025 (Thursday)', 'Christmas Day', 'Gazetted Holiday'],
+            ['01 Jan 2026 (Thursday)', 'New Year\'s Day', 'Holiday'],
+            ['26 Jan 2026 (Monday)', 'Republic Day (Celebration on Campus)', 'National Holiday'],
+            ['Mar 2026 (As Notified)', 'Holi Festival Holiday', 'Festival Holiday'],
+            ['01 May 2026 (Friday)', 'May Day / Bihar Foundation Observance', 'Holiday']
+          ]
+        }
+      };
+
+      const acadCalContent = document.getElementById('academicCalendarContent');
+      function renderAcademicCalendar(tabKey) {
+        if (!acadCalContent) return;
+        const data = academicCalendarData[tabKey] || academicCalendarData.odd;
+        const hlHtml = data.highlights.map(h => `<div class="cal-highlight-card"><strong>${h.strong}</strong><span>${h.span}</span></div>`).join('');
+        let tableHtml = '';
+        if (tabKey === 'holidays') {
+          tableHtml = `
+            <table class="hb-table">
+              <thead><tr><th style="width:26%;">Date / Period</th><th style="width:46%;">Occasion / Festival</th><th style="width:28%;">Category</th></tr></thead>
+              <tbody>${data.rows.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td><span class="cal-badge holiday">${r[2]}</span></td></tr>`).join('')}</tbody>
+            </table>
+          `;
+        } else {
+          tableHtml = `
+            <table class="hb-table">
+              <thead><tr><th style="width:22%;">Schedule / Period</th><th style="width:44%;">Academic / Co-Curricular Activity</th><th style="width:18%;">Venue / Cell</th><th style="width:16%;">Type</th></tr></thead>
+              <tbody>${data.rows.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="cal-badge ${r[3]}">${r[3]}</span></td></tr>`).join('')}</tbody>
+            </table>
+          `;
+        }
+        acadCalContent.innerHTML = `<h4 class="acad-pane-title">${data.title}</h4><p class="acad-pane-sub">${data.sub}</p><div class="cal-highlights">${hlHtml}</div>${tableHtml}`;
+      }
+
+      document.querySelectorAll('[data-acal-tab]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-acal-tab]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderAcademicCalendar(btn.getAttribute('data-acal-tab'));
+        });
+      });
       document.getElementById('printAcadCalBtn')?.addEventListener('click', () => {
         document.body.classList.remove('print-handbook', 'print-syllabus', 'print-outcomes', 'print-exam-cal');
         document.body.classList.add('print-acad-cal');
         window.print();
       });
+      renderAcademicCalendar('odd');
 
-      renderAcademicCalendar();
-
-      // ===== SEPARATE EXAMINATION CALENDAR 2025-2026 CONTROLLER =====
+      // ===== EXAMINATION CALENDAR 2025-2026 =====
       const examCalendarData = {
-        odd: [
-          { event: 'First Continuous Internal Assessment (CIA-1 / Model Test 1)', sem: 'Sem I, III &amp; V (BCA &amp; BBA)', dates: '15 Sep &ndash; 20 Sep 2025', weight: '15 Marks (Internal)', mode: 'Offline Written Test' },
-          { event: 'CIA-1 Evaluated Answer Script Review &amp; Marks Display', sem: 'Sem I, III &amp; V', dates: '26 Sep 2025', weight: 'Feedback &amp; Mentoring', mode: 'Department Notice Board' },
-          { event: 'Second Continuous Internal Assessment (CIA-2 / Model Test 2)', sem: 'Sem I, III &amp; V (BCA &amp; BBA)', dates: '10 Nov &ndash; 15 Nov 2025', weight: '15 Marks (Internal)', mode: 'Offline Written Test' },
-          { event: 'Assignments, Class Presentations, Viva &amp; Attendance Locking', sem: 'Sem I, III &amp; V', dates: '18 Nov &ndash; 25 Nov 2025', weight: '10 Marks (5 + 5)', mode: 'Internal Evaluation' },
-          { event: 'AKU End-Semester Examination Form &amp; Fee Submission', sem: 'Sem I, III &amp; V', dates: '20 Nov &ndash; 27 Nov 2025', weight: 'Mandatory', mode: 'PCHE Admin Counter / Portal' },
-          { event: 'Issue of Admit Cards (Subject to 75% Attendance &amp; No Dues)', sem: 'Sem I, III &amp; V', dates: '29 Nov &ndash; 01 Dec 2025', weight: 'Eligibility Check', mode: 'Examination Cell' },
-          { event: 'Odd Semester Practical / Computer Lab / OJT Viva Exams', sem: 'Sem I, III &amp; V (BCA &amp; BBA)', dates: '02 Dec &ndash; 06 Dec 2025', weight: 'University Practical', mode: 'High-Tech Labs (External Viva)' },
-          { event: 'AKU End-Semester Theory Examinations (Odd Semester)', sem: 'Sem I, III &amp; V (BCA &amp; BBA)', dates: '08 Dec &ndash; 20 Dec 2025', weight: '60% External Weightage', mode: 'University Exam Centre' },
-          { event: 'Declaration of Odd Semester Results (Tentative)', sem: 'Sem I, III &amp; V', dates: 'Last Week of Jan 2026', weight: 'SGPA / Grade Card', mode: 'AKU Patna / College Portal' }
-        ],
-        even: [
-          { event: 'First Continuous Internal Assessment (CIA-1 / Model Test 1)', sem: 'Sem II, IV &amp; VI (BCA &amp; BBA)', dates: '16 Feb &ndash; 21 Feb 2026', weight: '15 Marks (Internal)', mode: 'Offline Written Test' },
-          { event: 'CIA-1 Marks Publication &amp; Parent-Teacher Review', sem: 'Sem II, IV &amp; VI', dates: '28 Feb 2026', weight: 'Academic Progress', mode: 'Mentoring &amp; PTM' },
-          { event: 'Second Continuous Internal Assessment (CIA-2 / Model Test 2)', sem: 'Sem II, IV &amp; VI (BCA &amp; BBA)', dates: '06 Apr &ndash; 11 Apr 2026', weight: '15 Marks (Internal)', mode: 'Offline Written Test' },
-          { event: 'BCA Final Project (BCA-604) &amp; BBA Management Thesis (BBA-605) Submission', sem: 'Semester VI (Final Year)', dates: '20 Apr &ndash; 25 Apr 2026', weight: 'Major Project / Thesis', mode: 'Department Project Committee' },
-          { event: 'Assignments, Presentations, Attendance &amp; No-Dues Clearance', sem: 'Sem II, IV &amp; VI', dates: '24 Apr &ndash; 30 Apr 2026', weight: '10 Marks (5 + 5)', mode: 'Accounts, Library &amp; Exam Cell' },
-          { event: 'AKU Even Semester Exam Form &amp; Admit Card Distribution', sem: 'Sem II, IV &amp; VI', dates: '27 Apr &ndash; 02 May 2026', weight: '75% Attendance Required', mode: 'Examination Cell' },
-          { event: 'Even Semester Practical Labs, Project Defense &amp; Final Viva-Voce', sem: 'Sem II, IV &amp; VI', dates: '04 May &ndash; 09 May 2026', weight: 'Practical &amp; Viva', mode: 'Campus Labs / External Examiner' },
-          { event: 'AKU End-Semester Theory Examinations (Even Semester)', sem: 'Sem II, IV &amp; VI (BCA &amp; BBA)', dates: '11 May &ndash; 25 May 2026', weight: '60% External Weightage', mode: 'University Exam Centre' },
-          { event: 'Even Semester Results &amp; Add-On Certification Assessment', sem: 'All Semesters', dates: 'June 2026', weight: 'SGPA / CGPA &amp; Certificates', mode: 'AKU / PCHE Exam Cell' }
-        ]
+        odd: {
+          title: 'Odd Semester Examination Calendar (Semesters I, III &amp; V &mdash; 2025)',
+          sub: 'Internal Assessments (CIA-I &amp; CIA-II), Practical / Viva Examinations &amp; AKU End-Semester Schedule',
+          highlights: [
+            { strong: '08&ndash;13 Oct 2025', span: 'CIA-I Written &amp; Lab Tests' },
+            { strong: '10&ndash;15 Nov 2025', span: 'CIA-II &amp; Assignments' },
+            { strong: '24&ndash;29 Nov 2025', span: 'Internal Practical &amp; Viva' },
+            { strong: '01&ndash;15 Dec 2025', span: 'End-Semester Exams' }
+          ],
+          rows: [
+            ['15 Sep &ndash; 25 Sep 2025', 'AKU Examination Registration &amp; Examination Form Submission Window', 'Admin &amp; Exam Cell', 'academic'],
+            ['08 Oct &ndash; 13 Oct 2025', 'Continuous Internal Assessment &ndash; I (CIA-I) Theory &amp; Lab Tests', 'PCHE Campus', 'exam'],
+            ['10 Nov &ndash; 15 Nov 2025', 'Continuous Internal Assessment &ndash; II (CIA-II) &amp; Seminar / Case Presentations', 'PCHE Campus', 'exam'],
+            ['20 Nov 2025', 'Publication of Provisional Attendance &amp; CIA Internal Marks List', 'Notice Board / Cell', 'academic'],
+            ['24 Nov &ndash; 29 Nov 2025', 'Semester Practical Lab Examinations, Viva-Voce &amp; Record Checking', 'Computer Labs', 'exam'],
+            ['01 Dec &ndash; 15 Dec 2025', 'End-Semester University Theory &amp; Practical Examinations (AKU Schedule)', 'Designated Centre', 'exam']
+          ]
+        },
+        even: {
+          title: 'Even Semester Examination Calendar (Semesters II, IV &amp; VI &mdash; 2026)',
+          sub: 'Internal Assessments, OJT / Capstone Project Defense &amp; AKU End-Semester Examination Schedule',
+          highlights: [
+            { strong: '04&ndash;09 Mar 2026', span: 'CIA-I Written &amp; Lab Tests' },
+            { strong: '13&ndash;18 Apr 2026', span: 'CIA-II &amp; Project Review' },
+            { strong: '01&ndash;09 May 2026', span: 'Practical, OJT &amp; Viva' },
+            { strong: '18&ndash;30 May 2026', span: 'End-Semester Exams' }
+          ],
+          rows: [
+            ['16 Feb &ndash; 26 Feb 2026', 'Even Semester Exam Form &amp; Fee / Documentation Verification', 'Admin &amp; Exam Cell', 'academic'],
+            ['04 Mar &ndash; 09 Mar 2026', 'Continuous Internal Assessment &ndash; I (CIA-I) for Semesters II, IV &amp; VI', 'PCHE Campus', 'exam'],
+            ['13 Apr &ndash; 18 Apr 2026', 'Continuous Internal Assessment &ndash; II (CIA-II) &amp; Project / OJT Progress Evaluation', 'PCHE Campus', 'exam'],
+            ['24 Apr 2026', 'Final Attendance (Min. 75%) &amp; CIA Eligibility Notification', 'Notice Board / Cell', 'academic'],
+            ['01 May &ndash; 09 May 2026', 'Lab Practicals, BBA OJT / BCA Final Project Viva-Voce &amp; Admit Card Issue', 'Labs &amp; Exam Cell', 'exam'],
+            ['18 May &ndash; 30 May 2026', 'End-Semester University Examinations (AKU Schedule)', 'Designated Centre', 'exam']
+          ]
+        },
+        rules: {
+          title: 'Evaluation Scheme, Exam Hall Timings &amp; Candidate Guidelines',
+          sub: 'Mandatory rules for Internal Assessment (CIA), Practicals, and End-Semester Examinations',
+          highlights: [
+            { strong: '75% Min.', span: 'Mandatory Attendance' },
+            { strong: '15 Mins Prior', span: 'Reporting Before Exam' },
+            { strong: 'CIA + End-Sem', span: 'Continuous + University' },
+            { strong: 'Zero Tolerance', span: 'Against Unfair Means' }
+          ],
+          extraHtml: `
+            <div class="exam-timing-grid">
+              <div class="exam-rule-box">
+                <h5>Assessment &amp; Eligibility Rules</h5>
+                <ul>
+                  <li>Students must maintain at least <strong>75% attendance</strong> in lectures and practicals to sit for End-Semester Examinations.</li>
+                  <li>Both <strong>CIA-I and CIA-II</strong>, lab records, assignments, and project reviews are compulsory components of continuous evaluation.</li>
+                  <li>Admit Card and valid <strong>PCHE Identity Card</strong> must be carried on every examination day.</li>
+                </ul>
+              </div>
+              <div class="exam-rule-box">
+                <h5>Examination Hall Discipline</h5>
+                <ul>
+                  <li>Report to the examination hall at least <strong>15 minutes before</strong> the scheduled commencement time.</li>
+                  <li>Mobile phones, smartwatches, programmable calculators (unless permitted), and written notes are strictly prohibited.</li>
+                  <li>Any malpractice or unfair means will be reported to the Examination Committee / University for strict action.</li>
+                </ul>
+              </div>
+            </div>
+          `
+        }
       };
 
-      let ecalTab = 'odd';
-      const ecalContainer = document.getElementById('examCalendarContent');
-      const ecalTabBtns = document.querySelectorAll('[data-ecal-tab]');
-
-      function renderExamCalendar() {
-        if (!ecalContainer) return;
-
-        if (ecalTab === 'rules') {
-          ecalContainer.innerHTML = `
-            <div class="doc-poster">
-              ${getPcheLetterhead()}
-              <div class="doc-big-title" style="font-size:clamp(24px,3.2vw,34px);">
-                <span class="t-bca-1">Evaluation Scheme</span> <span class="t-bca-2">&amp; Exam Rules</span>
-              </div>
-              <span class="doc-ribbon bba-ribbon">PATNA COLLEGE OF HIGHER EDUCATION, PATNA &bull; SESSION 2025&ndash;2026</span>
-
-              <div class="co-table-wrap">
-                <table class="co-official-table">
-                  <thead>
-                    <tr>
-                      <th style="width:10%;">S.No.</th>
-                      <th style="width:45%;">Assessment Component</th>
-                      <th style="width:20%;">Weightage / Marks</th>
-                      <th style="width:25%;">Minimum Pass Criteria</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr><td><strong>1</strong></td><td>First Model Test (CIA-1)</td><td>15 Marks</td><td rowspan="4" style="vertical-align:middle;"><strong>40% Pass Marks</strong><br>(Required in both Theory &amp; Practical papers)</td></tr>
-                    <tr><td><strong>2</strong></td><td>Second Model Test (CIA-2)</td><td>15 Marks</td></tr>
-                    <tr><td><strong>3</strong></td><td>Class Presentations, Assignments, Viva &amp; Seminars</td><td>5 Marks</td></tr>
-                    <tr><td><strong>4</strong></td><td>Attendance Bonus (Awarded for &gt;75% Attendance)</td><td>5 Marks</td></tr>
-                    <tr><td><strong>Total CIA</strong></td><td><strong>Continuous Internal Assessment (In-Semester)</strong></td><td><strong>40% (40 Marks)</strong></td><td>Carried forward for Arrear papers</td></tr>
-                    <tr><td><strong>End-Sem</strong></td><td><strong>AKU End-Semester University Examination</strong></td><td><strong>60% (60 Marks)</strong></td><td>Admit Card &amp; 75% Attendance Mandatory</td></tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="exam-timing-grid">
-                <div class="exam-rule-box">
-                  <h5>&#9200; Official Examination Hall Schedule (9:00 AM Session)</h5>
-                  <ul>
-                    <li><strong>08:40 AM:</strong> Examination Halls open for student seating.</li>
-                    <li><strong>08:55 AM:</strong> Students must be seated; Exam Hall doors close.</li>
-                    <li><strong>09:00 AM:</strong> Examination commences promptly after bell.</li>
-                    <li><strong>09:15 AM:</strong> Main Gate closes; latecomers permitted only with signed slip from Controller of Examinations.</li>
-                    <li><strong>11:00 AM:</strong> Earliest time to submit answer script &amp; exit hall (after 2 hours).</li>
-                  </ul>
-                </div>
-                <div class="exam-rule-box">
-                  <h5>&#9888; Eligibility &amp; Anti-Malpractice Policy</h5>
-                  <ul>
-                    <li><strong>Mandatory Attendance:</strong> Minimum 75% aggregate attendance is required to receive Admit Card.</li>
-                    <li><strong>No Electronic Gadgets:</strong> Mobiles, smartwatches, chits, and unauthorized notes are strictly banned inside exam halls.</li>
-                    <li><strong>First Instance of Unfair Means:</strong> Cancellation of the concerned paper (Zero marks awarded).</li>
-                    <li><strong>Second Instance / Serious Breach:</strong> Cancellation of all semester papers and disciplinary debarment.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
+      const examCalContent = document.getElementById('examCalendarContent');
+      function renderExamCalendar(tabKey) {
+        if (!examCalContent) return;
+        const data = examCalendarData[tabKey] || examCalendarData.odd;
+        const hlHtml = data.highlights.map(h => `<div class="cal-highlight-card"><strong>${h.strong}</strong><span>${h.span}</span></div>`).join('');
+        let bodyHtml = '';
+        if (data.rows) {
+          bodyHtml = `
+            <table class="hb-table">
+              <thead><tr><th style="width:22%;">Schedule / Window</th><th style="width:44%;">Examination / Assessment Activity</th><th style="width:18%;">Conducting Body</th><th style="width:16%;">Category</th></tr></thead>
+              <tbody>${data.rows.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="cal-badge ${r[3]}">${r[3]}</span></td></tr>`).join('')}</tbody>
+            </table>
           `;
-        } else {
-          const isOdd = ecalTab === 'odd';
-          const rows = examCalendarData[ecalTab] || [];
-          ecalContainer.innerHTML = `
-            <div class="doc-poster">
-              ${getPcheLetterhead()}
-              <div class="doc-big-title" style="font-size:clamp(24px,3.2vw,34px);">
-                <span class="t-bca-1">Examination Calendar</span> <span class="t-bca-2">2025&ndash;2026</span>
-              </div>
-              <span class="doc-ribbon ${isOdd ? 'bba-ribbon' : 'bca-ribbon'}">
-                ${isOdd ? 'ODD SEMESTER EXAMINATIONS (SEMESTER I, III &amp; V &mdash; 2025)' : 'EVEN SEMESTER EXAMINATIONS (SEMESTER II, IV &amp; VI &mdash; 2026)'}
-              </span>
-              <div class="co-table-wrap">
-                <table class="co-official-table">
-                  <thead>
-                    <tr>
-                      <th style="width:32%;">Examination / Assessment Event</th>
-                      <th style="width:18%;">Applicable Semesters</th>
-                      <th style="width:18%;">Scheduled Dates</th>
-                      <th style="width:16%;">Weightage</th>
-                      <th style="width:16%;">Mode / Venue</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    ${rows.map(r => `
-                      <tr>
-                        <td><strong>${r.event}</strong></td>
-                        <td>${r.sem}</td>
-                        <td><strong>${r.dates}</strong></td>
-                        <td>${r.weight}</td>
-                        <td>${r.mode}</td>
-                      </tr>
-                    `).join('')}
-                  </tbody>
-                </table>
-              </div>
-              <p style="font-size:12.5px;color:var(--muted);margin:14px 0 0;">* Note: End-Semester Theory Examination dates are tentative and aligned with Aryabhatta Knowledge University (AKU), Patna official notifications.</p>
-            </div>
-          `;
+        } else if (data.extraHtml) {
+          bodyHtml = data.extraHtml;
         }
+        examCalContent.innerHTML = `<h4 class="acad-pane-title">${data.title}</h4><p class="acad-pane-sub">${data.sub}</p><div class="cal-highlights">${hlHtml}</div>${bodyHtml}`;
       }
 
-      ecalTabBtns.forEach(btn => {
+      document.querySelectorAll('[data-ecal-tab]').forEach(btn => {
         btn.addEventListener('click', () => {
-          ecalTab = btn.getAttribute('data-ecal-tab');
-          ecalTabBtns.forEach(b => b.classList.toggle('active', b === btn));
-          renderExamCalendar();
+          document.querySelectorAll('[data-ecal-tab]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderExamCalendar(btn.getAttribute('data-ecal-tab'));
         });
       });
-
       document.getElementById('printExamCalBtn')?.addEventListener('click', () => {
         document.body.classList.remove('print-handbook', 'print-syllabus', 'print-outcomes', 'print-acad-cal');
         document.body.classList.add('print-exam-cal');
         window.print();
       });
+      renderExamCalendar('odd');
 
-      renderExamCalendar();
-
-      // ===== INTERACTIVE 12-ITEM DOCUMENTS CHECKLIST =====
-      const docCheckboxes = document.querySelectorAll('#docGrid input[type="checkbox"]');
-      const docCounter = document.getElementById('docCounter');
-      const docProgress = document.getElementById('docProgress');
-
-      function updateDocProgress() {
-        const total = docCheckboxes.length;
-        let checkedCount = 0;
-        docCheckboxes.forEach(cb => {
-          const item = cb.closest('.doc-item');
-          if (cb.checked) {
-            checkedCount++;
-            item?.classList.add('checked');
-          } else {
-            item?.classList.remove('checked');
-          }
-        });
-        if (docCounter) docCounter.textContent = `${checkedCount} of ${total} documents ready`;
-        if (docProgress) docProgress.style.width = `${(checkedCount / total) * 100}%`;
-      }
-      docCheckboxes.forEach(cb => cb.addEventListener('change', updateDocProgress));
-
-      // ===== ADMISSION ENQUIRY FORM (EMAIL & WHATSAPP) =====
-      const feedback = document.getElementById('formFeedback');
-
-      function getValidatedEnquiry() {
-        const name = document.getElementById('studentName').value.trim();
-        const phone = document.getElementById('phone').value.trim();
-        const email = document.getElementById('email').value.trim() || 'Not provided';
-        const course = document.getElementById('course').value;
-        const addon = document.getElementById('addonInterest')?.value || 'Not selected';
-        const bscc = document.getElementById('bsccInterest').checked ? 'Yes (Bihar Student Credit Card Yojana)' : 'No';
-        const msg = document.getElementById('message').value.trim() || 'None';
-
-        if (!name || !phone || !course) {
-          feedback.textContent = 'Please fill in Student Name, Mobile Number, and Programme Interested In.';
-          feedback.className = 'form-feedback show error';
-          return null;
-        }
-        return { name, phone, email, course, addon, bscc, msg };
-      }
-
-      document.getElementById('sendEmailBtn')?.addEventListener('click', () => {
-        const data = getValidatedEnquiry();
-        if (!data) return;
-        const subject = encodeURIComponent(`Admission Enquiry - ${data.course} (${data.name})`);
-        const body = encodeURIComponent(
-          `Hello Patna College of Higher Education, Patna Admission Desk,\n\n` +
-          `Student Name: ${data.name}\n` +
-          `Mobile Number: ${data.phone}\n` +
-          `Email: ${data.email}\n` +
-          `Programme: ${data.course}\n` +
-          `Add-On Course Interest: ${data.addon}\n` +
-          `Bihar Student Credit Card Interest: ${data.bscc}\n` +
-          `Message: ${data.msg}\n`
-        );
-        feedback.textContent = 'Opening your email app to send enquiry to Patna College of Higher Education, Patna (sanu.sanuonly@gmail.com)...';
-        feedback.className = 'form-feedback show success';
-        window.location.href = `mailto:sanu.sanuonly@gmail.com?subject=${subject}&body=${body}`;
-      });
-
-      document.getElementById('sendWhatsappBtn')?.addEventListener('click', () => {
-        const data = getValidatedEnquiry();
-        if (!data) return;
-        const text = encodeURIComponent(
-          `*Patna College of Higher Education, Patna*\n` +
-          `*Admission Enquiry*\n\n` +
-          `Name: ${data.name}\n` +
-          `Mobile: ${data.phone}\n` +
-          `Email: ${data.email}\n` +
-          `Programme: ${data.course}\n` +
-          `Add-On Course Interest: ${data.addon}\n` +
-          `BSCC Yojana: ${data.bscc}\n` +
-          `Message: ${data.msg}`
-        );
-        feedback.textContent = 'Opening WhatsApp chat with Patna College of Higher Education, Patna...';
-        feedback.className = 'form-feedback show success';
-        window.open(`https://wa.me/919931845331?text=${text}`, '_blank', 'noopener');
-      });
-
-      // ===== ADD-ON COURSES CATEGORY FILTER =====
-      const filterBtns = document.querySelectorAll('.filter-pill');
+      // ===== ADD-ON COURSES FILTER & QUICK ENQUIRY =====
+      const filterPills = document.querySelectorAll('.filter-pill');
       const addonCards = document.querySelectorAll('.addon-card');
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          const cat = btn.getAttribute('data-filter');
-          filterBtns.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
+      filterPills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          const filter = pill.getAttribute('data-filter');
+          filterPills.forEach(p => p.classList.remove('active'));
+          pill.classList.add('active');
           addonCards.forEach(card => {
-            if (cat === 'all' || card.getAttribute('data-category') === cat) {
-              card.classList.remove('hidden');
-            } else {
-              card.classList.add('hidden');
-            }
+            const cat = card.getAttribute('data-category');
+            card.classList.toggle('hidden', !(filter === 'all' || cat === filter));
           });
         });
       });
 
-      // ===== DIRECT ENQUIRE PRE-SELECT FOR ADD-ON COURSES =====
       const addonSelect = document.getElementById('addonInterest');
       document.querySelectorAll('.addon-enquire-btn').forEach(btn => {
         btn.addEventListener('click', () => {
-          const selectedCourse = btn.getAttribute('data-course');
-          if (addonSelect && selectedCourse) {
-            for (const opt of addonSelect.options) {
-              if (opt.value === selectedCourse || opt.textContent === selectedCourse) {
-                addonSelect.value = opt.value;
+          const courseName = btn.getAttribute('data-course');
+          if (addonSelect && courseName) {
+            for (let i = 0; i < addonSelect.options.length; i++) {
+              if (addonSelect.options[i].value === courseName) {
+                addonSelect.selectedIndex = i;
                 break;
               }
             }
@@ -4997,47 +5009,39 @@
         });
       });
 
-      // ===== INTERACTIVE SHORT VIDEO REELS PLAYER =====
-      const reelData = [
+      // ===== SHORT VIDEOS / REELS MODAL PLAYER =====
+      const reelsData = [
         {
-          videoSrc: 'videos/reel1.mp4',
-          tag: 'FULL STACK & APP DEV LAB',
-          courseValue: 'Full Stack Development',
-          slides: [
-            { img: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85', title: 'Full Stack Web Development', text: 'Master React, Node.js, Java, Python & SQL by building real production web applications.' },
-            { img: 'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=85', title: 'Mobile App Development', text: 'Create and deploy Android & Flutter apps directly in PCHE high-tech computer labs.' },
-            { img: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=85', title: '100% Practical Coding', text: 'Live code reviews, GitHub portfolios & dedicated placement prep for software roles.' }
-          ]
+          tag: 'FULL STACK & APP DEV',
+          title: 'Full Stack & Mobile App Lab',
+          desc: 'Students build responsive web apps and Android/Flutter mobile projects in PCHE High-Tech Computer Lab (Lab.png).',
+          poster: 'Lab.png',
+          videoUrl: '',
+          durationSec: 12
         },
         {
-          videoSrc: 'videos/reel2.mp4',
           tag: 'AI/ML, BIG DATA & CLOUD',
-          courseValue: 'AI & Machine Learning (AI/ML)',
-          slides: [
-            { img: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85', title: 'AI & Machine Learning', text: 'Train Python ML models, neural networks & Generative AI applications with expert mentors.' },
-            { img: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85', title: 'Big Data & Hadoop', text: 'Hands-on training in Hadoop, HDFS, Hive, Pig, Kafka & Spark for high-paying data careers.' },
-            { img: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85', title: 'Cloud Computing', text: 'Deploy scalable cloud architectures on AWS & Microsoft Azure with Docker containers.' }
-          ]
+          title: 'AI/ML, Big Data & Cloud Wing',
+          desc: 'Hands-on training in Python AI/ML, Hadoop/Big Data pipelines, and cloud deployment in Practical Wing (Lab (1).png).',
+          poster: 'Lab (1).png',
+          videoUrl: '',
+          durationSec: 12
         },
         {
-          videoSrc: 'videos/reel3.mp4',
-          tag: 'CYBER SECURITY & WEB3',
-          courseValue: 'Cyber Security',
-          slides: [
-            { img: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=85', title: 'Cyber Security Defense', text: 'Learn network security, threat monitoring, firewalls & enterprise security operations.' },
-            { img: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=85', title: 'Ethical Hacking Lab', text: 'Practice vulnerability assessment & penetration testing using Kali Linux in safe labs.' },
-            { img: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=900&q=85', title: 'Blockchain Technology', text: 'Write Solidity smart contracts & build decentralized Web3 apps for next-gen finance.' }
-          ]
+          tag: 'CYBER SECURITY & RESEARCH',
+          title: 'Cyber Security, Web3 & Smart Library',
+          desc: 'Ethical hacking simulations, blockchain fundamentals, and digital research in Smart Library (Smart_Library.png).',
+          poster: 'Smart_Library.png',
+          videoUrl: '',
+          durationSec: 12
         },
         {
-          videoSrc: 'videos/reel4.mp4',
-          tag: 'ROBOTICS, POWER BI & TALLY',
-          courseValue: 'Robotics & IoT',
-          slides: [
-            { img: 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=85', title: 'Robotics & IoT Lab', text: 'Design smart automated bots & IoT circuits using Arduino, Raspberry Pi & sensors.' },
-            { img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85', title: 'Power BI & Analytics', text: 'Build executive business dashboards with Power BI, DAX, SQL & Advanced Excel.' },
-            { img: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=85', title: 'Tally Prime with GST', text: 'Master real-world accounting, GST filing, inventory & payroll for immediate employability.' }
-          ]
+          tag: 'ROBOTICS, BI & TALLY PRIME',
+          title: 'Robotics, Power BI & Tally Prime',
+          desc: 'Smart classroom sessions (Classroom.png) covering Arduino/IoT robotics, Power BI dashboards, and Tally with GST.',
+          poster: 'Classroom.png',
+          videoUrl: '',
+          durationSec: 12
         }
       ];
 
@@ -5053,121 +5057,169 @@
       const reelPlayPauseBtn = document.getElementById('reelPlayPauseBtn');
       const reelEnquireCta = document.getElementById('reelEnquireCta');
 
-      let activeReel = null;
-      let activeSlideIdx = 0;
-      let reelPaused = false;
-      let reelElapsed = 0;
-      let reelInterval = null;
-      const SLIDE_DURATION_MS = 4000;
+      let motionInterval = null;
+      let motionElapsed = 0;
+      let motionDuration = 12;
+      let motionPaused = false;
 
-      function stopReelTimers() {
-        clearInterval(reelInterval);
-        reelInterval = null;
-      }
-
-      function renderMotionSlide() {
-        if (!activeReel) return;
-        const slide = activeReel.slides[activeSlideIdx];
-        reelMotionImg.src = slide.img;
-        reelCaptionTag.textContent = activeReel.tag;
-        reelModalTitle.textContent = slide.title;
-        reelCaptionText.textContent = slide.text;
+      function stopMotionReel() {
+        clearInterval(motionInterval);
+        motionInterval = null;
+        motionElapsed = 0;
+        motionPaused = false;
+        reelMotionPlayer?.classList.remove('active', 'paused');
+        if (reelProgressFill) reelProgressFill.style.width = '0%';
       }
 
       function startMotionReel(reel) {
-        activeReel = reel;
-        activeSlideIdx = 0;
-        reelElapsed = 0;
-        reelPaused = false;
-        reelVideoEl.style.display = 'none';
-        reelMotionPlayer.classList.add('active');
-        reelMotionPlayer.classList.remove('paused');
-        reelPlayPauseBtn.innerHTML = '&#10074;&#10074; Pause';
-        renderMotionSlide();
-
-        stopReelTimers();
-        const totalDuration = reel.slides.length * SLIDE_DURATION_MS;
-        reelInterval = setInterval(() => {
-          if (reelPaused) return;
-          reelElapsed += 100;
-          if (reelElapsed >= totalDuration) {
-            reelElapsed = 0;
+        stopMotionReel();
+        motionDuration = reel.durationSec || 12;
+        if (reelMotionImg) reelMotionImg.src = reel.poster;
+        if (reelCaptionTag) reelCaptionTag.textContent = reel.tag;
+        if (reelModalTitle) reelModalTitle.textContent = reel.title;
+        if (reelCaptionText) reelCaptionText.textContent = reel.desc;
+        if (reelPlayPauseBtn) reelPlayPauseBtn.innerHTML = '&#10074;&#10074; Pause';
+        reelMotionPlayer?.classList.add('active');
+        motionInterval = setInterval(() => {
+          if (!motionPaused) {
+            motionElapsed += 0.2;
+            const pct = Math.min(100, (motionElapsed / motionDuration) * 100);
+            if (reelProgressFill) reelProgressFill.style.width = pct + '%';
+            if (motionElapsed >= motionDuration) motionElapsed = 0;
           }
-          const newIdx = Math.floor(reelElapsed / SLIDE_DURATION_MS);
-          if (newIdx !== activeSlideIdx) {
-            activeSlideIdx = newIdx;
-            renderMotionSlide();
-          }
-          reelProgressFill.style.width = `${(reelElapsed / totalDuration) * 100}%`;
-        }, 100);
+        }, 200);
       }
 
       function openReel(index) {
-        const reel = reelData[index];
+        const reel = reelsData[index];
         if (!reel || !reelModal) return;
         reelModal.classList.add('open');
         document.body.style.overflow = 'hidden';
-
-        reelEnquireCta.onclick = () => {
-          closeReel();
-          if (addonSelect && reel.courseValue) {
-            addonSelect.value = reel.courseValue;
+        if (reel.videoUrl && reelVideoEl) {
+          stopMotionReel();
+          reelVideoEl.style.display = 'block';
+          reelVideoEl.src = reel.videoUrl;
+          reelVideoEl.play().catch(() => startMotionReel(reel));
+        } else {
+          if (reelVideoEl) {
+            reelVideoEl.pause();
+            reelVideoEl.style.display = 'none';
+            reelVideoEl.removeAttribute('src');
           }
-        };
-
-        reelMotionPlayer.classList.remove('active');
-        reelVideoEl.style.display = 'block';
-        reelVideoEl.src = reel.videoSrc;
-        reelVideoEl.onerror = () => {
-          reelVideoEl.onerror = null;
           startMotionReel(reel);
-        };
-        const playPromise = reelVideoEl.play();
-        if (playPromise !== undefined) {
-          playPromise.catch(() => {
-            if (reelVideoEl.readyState === 0) {
-              startMotionReel(reel);
-            }
-          });
         }
       }
 
       function closeReel() {
-        stopReelTimers();
-        reelModal?.classList.remove('open');
+        if (!reelModal) return;
+        reelModal.classList.remove('open');
         document.body.style.overflow = '';
         if (reelVideoEl) {
           reelVideoEl.pause();
           reelVideoEl.removeAttribute('src');
-          reelVideoEl.load();
+          reelVideoEl.style.display = 'none';
         }
+        stopMotionReel();
       }
 
       document.querySelectorAll('.reel-card').forEach(card => {
         const idx = parseInt(card.getAttribute('data-reel'), 10);
         card.addEventListener('click', () => openReel(idx));
         card.addEventListener('keydown', e => {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            openReel(idx);
-          }
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openReel(idx); }
         });
       });
 
-      closeReelBtn?.addEventListener('click', closeReel);
-      reelModal?.addEventListener('click', e => {
-        if (e.target === reelModal) closeReel();
-      });
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape' && reelModal?.classList.contains('open')) closeReel();
-      });
       reelPlayPauseBtn?.addEventListener('click', () => {
-        reelPaused = !reelPaused;
-        reelMotionPlayer.classList.toggle('paused', reelPaused);
-        reelPlayPauseBtn.innerHTML = reelPaused ? '&#9654; Play' : '&#10074;&#10074; Pause';
+        motionPaused = !motionPaused;
+        reelMotionPlayer?.classList.toggle('paused', motionPaused);
+        reelPlayPauseBtn.innerHTML = motionPaused ? '&#9654; Resume' : '&#10074;&#10074; Pause';
+      });
+      closeReelBtn?.addEventListener('click', closeReel);
+      reelEnquireCta?.addEventListener('click', closeReel);
+      reelModal?.addEventListener('click', e => { if (e.target === reelModal) closeReel(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && reelModal?.classList.contains('open')) closeReel(); });
+
+      // ===== DOCUMENTS CHECKLIST TRACKER =====
+      const docCheckboxes = Array.from(document.querySelectorAll('#docGrid input[type="checkbox"]'));
+      const docCounter = document.getElementById('docCounter');
+      const docProgress = document.getElementById('docProgress');
+      function updateDocTracker() {
+        const total = docCheckboxes.length;
+        const checkedCount = docCheckboxes.filter(cb => cb.checked).length;
+        docCheckboxes.forEach(cb => cb.closest('.doc-item')?.classList.toggle('checked', cb.checked));
+        if (docCounter) docCounter.textContent = `${checkedCount} of ${total} documents ready`;
+        if (docProgress) docProgress.style.width = `${total ? (checkedCount / total) * 100 : 0}%`;
+      }
+      docCheckboxes.forEach(cb => cb.addEventListener('change', updateDocTracker));
+      updateDocTracker();
+
+      // ===== ADMISSIONS ENQUIRY FORM (EMAIL & WHATSAPP) =====
+      const COLLEGE_EMAIL = 'info@patnacollegeofhighereducation.com';
+      const ADMISSION_WHATSAPP = '919386107090';
+      const nameInput = document.getElementById('studentName');
+      const phoneInput = document.getElementById('phone');
+      const emailInput = document.getElementById('email');
+      const courseInput = document.getElementById('course');
+      const addonInput = document.getElementById('addonInterest');
+      const bsccInput = document.getElementById('bsccInterest');
+      const msgInput = document.getElementById('message');
+      const feedbackEl = document.getElementById('formFeedback');
+
+      function showFeedback(type, text) {
+        if (!feedbackEl) return;
+        feedbackEl.className = `form-feedback show ${type}`;
+        feedbackEl.textContent = text;
+      }
+
+      function validateForm() {
+        const name = nameInput.value.trim();
+        const phoneDigits = phoneInput.value.replace(/\D/g, '');
+        const course = courseInput.value.trim();
+        const email = emailInput.value.trim();
+        if (!name) { showFeedback('error', 'Please enter the student name.'); nameInput.focus(); return null; }
+        if (phoneDigits.length < 10) { showFeedback('error', 'Please enter a valid 10-digit mobile number.'); phoneInput.focus(); return null; }
+        if (!course) { showFeedback('error', 'Please select a programme (BCA or BBA).'); courseInput.focus(); return null; }
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showFeedback('error', 'Please enter a valid email address or leave it blank.'); emailInput.focus(); return null; }
+        return {
+          name,
+          phone: phoneInput.value.trim(),
+          email: email || 'Not provided',
+          course,
+          addon: addonInput ? addonInput.value : 'Not selected',
+          bscc: bsccInput.checked ? 'Yes — Interested in Bihar Student Credit Card Yojana' : 'No',
+          message: msgInput.value.trim() || 'None'
+        };
+      }
+
+      document.getElementById('sendEmailBtn')?.addEventListener('click', () => {
+        const data = validateForm();
+        if (!data) return;
+        const subject = encodeURIComponent(`Admission Enquiry - ${data.course} - ${data.name}`);
+        const body = encodeURIComponent(
+          `Hello PCHE Admission Team,\n\nPlease find my admission enquiry details:\n\n` +
+          `Student Name: ${data.name}\nMobile Number: ${data.phone}\nEmail ID: ${data.email}\n` +
+          `Programme: ${data.course}\nAdd-On Course Interest: ${data.addon}\n` +
+          `Bihar Student Credit Card Yojana: ${data.bscc}\nMessage: ${data.message}\n\n` +
+          `Sent from Patna College of Higher Education Website`
+        );
+        showFeedback('success', 'Opening your email client with the filled admission enquiry...');
+        window.location.href = `mailto:${COLLEGE_EMAIL}?subject=${subject}&body=${body}`;
       });
 
-      // ===== DYNAMIC COPYRIGHT YEAR =====
+      document.getElementById('sendWhatsappBtn')?.addEventListener('click', () => {
+        const data = validateForm();
+        if (!data) return;
+        const text = encodeURIComponent(
+          `*Admission Enquiry — Patna College of Higher Education (PCHE)*\n\n` +
+          `*Student Name:* ${data.name}\n*Mobile:* ${data.phone}\n*Email:* ${data.email}\n` +
+          `*Programme:* ${data.course}\n*Add-On Course:* ${data.addon}\n` +
+          `*BSCC Yojana:* ${data.bscc}\n*Message:* ${data.message}`
+        );
+        showFeedback('success', 'Opening WhatsApp with your admission enquiry message...');
+        window.open(`https://wa.me/${ADMISSION_WHATSAPP}?text=${text}`, '_blank', 'noopener');
+      });
+
       const yearEl = document.getElementById('year');
       if (yearEl) yearEl.textContent = new Date().getFullYear();
     });
