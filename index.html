@@ -5224,5 +5224,50 @@
       if (yearEl) yearEl.textContent = new Date().getFullYear();
     });
   </script>
+
+  <!-- ===== SOURCE CODE & INSPECT SHORTCUT PROTECTION ===== -->
+  <script>
+    (function () {
+      // Disable right-click context menu ("View Page Source" / "Inspect")
+      document.addEventListener('contextmenu', function (e) {
+        e.preventDefault();
+      });
+
+      // Disable Ctrl+U, F12, Ctrl+Shift+I/J/C, Ctrl+S (and Mac Cmd+Option equivalents)
+      document.addEventListener('keydown', function (e) {
+        const key = (e.key || '').toLowerCase();
+        const ctrlOrMeta = e.ctrlKey || e.metaKey;
+
+        // Block Ctrl+U / Cmd+U / Cmd+Option+U (View Source)
+        if (ctrlOrMeta && key === 'u') {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+
+        // Block Ctrl+S / Cmd+S (Save Webpage)
+        if (ctrlOrMeta && key === 's') {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+
+        // Block F12 (Developer Tools)
+        if (e.key === 'F12' || e.keyCode === 123) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+
+        // Block Ctrl+Shift+I / J / C and Cmd+Option+I / J / C (DevTools / Console / Inspect)
+        if ((ctrlOrMeta && e.shiftKey && ['i', 'j', 'c'].includes(key)) ||
+            (e.metaKey && e.altKey && ['i', 'j', 'c', 'u'].includes(key))) {
+          e.preventDefault();
+          e.stopPropagation();
+          return false;
+        }
+      }, true);
+    })();
+  </script>
 </body>
 </html>
